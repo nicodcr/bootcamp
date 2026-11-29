@@ -1,0 +1,1970 @@
+﻿SELECT *
+FROM customers;
+ customer_id |             company_name             |      contact_name       |         contact_title          |                    address                     |      city       |    region     | postal_code |   country   |       phone       |        fax        
+-------------+--------------------------------------+-------------------------+--------------------------------+------------------------------------------------+-----------------+---------------+-------------+-------------+-------------------+-------------------
+ ALFKI       | Alfreds Futterkiste                  | Maria Anders            | Sales Representative           | Obere Str. 57                                  | Berlin          |               | 12209       | Germany     | 030-0074321       | 030-0076545
+ ANATR       | Ana Trujillo Emparedados y helados   | Ana Trujillo            | Owner                          | Avda. de la Constitución 2222                  | México D.F.     |               | 05021       | Mexico      | (5) 555-4729      | (5) 555-3745
+ ANTON       | Antonio Moreno Taquería              | Antonio Moreno          | Owner                          | Mataderos  2312                                | México D.F.     |               | 05023       | Mexico      | (5) 555-3932      | 
+ AROUT       | Around the Horn                      | Thomas Hardy            | Sales Representative           | 120 Hanover Sq.                                | London          |               | WA1 1DP     | UK          | (171) 555-7788    | (171) 555-6750
+ BERGS       | Berglunds snabbköp                   | Christina Berglund      | Order Administrator            | Berguvsvägen  8                                | Luleå           |               | S-958 22    | Sweden      | 0921-12 34 65     | 0921-12 34 67
+ BLAUS       | Blauer See Delikatessen              | Hanna Moos              | Sales Representative           | Forsterstr. 57                                 | Mannheim        |               | 68306       | Germany     | 0621-08460        | 0621-08924
+ BLONP       | Blondesddsl père et fils             | Frédérique Citeaux      | Marketing Manager              | 24, place Kléber                               | Strasbourg      |               | 67000       | France      | 88.60.15.31       | 88.60.15.32
+ BOLID       | Bólido Comidas preparadas            | Martín Sommer           | Owner                          | C/ Araquil, 67                                 | Madrid          |               | 28023       | Spain       | (91) 555 22 82    | (91) 555 91 99
+ BONAP       | Bon app'                             | Laurence Lebihan        | Owner                          | 12, rue des Bouchers                           | Marseille       |               | 13008       | France      | 91.24.45.40       | 91.24.45.41
+ BOTTM       | Bottom-Dollar Markets                | Elizabeth Lincoln       | Accounting Manager             | 23 Tsawassen Blvd.                             | Tsawassen       | BC            | T2F 8M4     | Canada      | (604) 555-4729    | (604) 555-3745
+ BSBEV       | B's Beverages                        | Victoria Ashworth       | Sales Representative           | Fauntleroy Circus                              | London          |               | EC2 5NT     | UK          | (171) 555-1212    | 
+ CACTU       | Cactus Comidas para llevar           | Patricio Simpson        | Sales Agent                    | Cerrito 333                                    | Buenos Aires    |               | 1010        | Argentina   | (1) 135-5555      | (1) 135-4892
+ CENTC       | Centro comercial Moctezuma           | Francisco Chang         | Marketing Manager              | Sierras de Granada 9993                        | México D.F.     |               | 05022       | Mexico      | (5) 555-3392      | (5) 555-7293
+ CHOPS       | Chop-suey Chinese                    | Yang Wang               | Owner                          | Hauptstr. 29                                   | Bern            |               | 3012        | Switzerland | 0452-076545       | 
+ COMMI       | Comércio Mineiro                     | Pedro Afonso            | Sales Associate                | Av. dos Lusíadas, 23                           | Sao Paulo       | SP            | 05432-043   | Brazil      | (11) 555-7647     | 
+ CONSH       | Consolidated Holdings                | Elizabeth Brown         | Sales Representative           | Berkeley Gardens 12  Brewery                   | London          |               | WX1 6LT     | UK          | (171) 555-2282    | (171) 555-9199
+ DRACD       | Drachenblut Delikatessen             | Sven Ottlieb            | Order Administrator            | Walserweg 21                                   | Aachen          |               | 52066       | Germany     | 0241-039123       | 0241-059428
+ DUMON       | Du monde entier                      | Janine Labrune          | Owner                          | 67, rue des Cinquante Otages                   | Nantes          |               | 44000       | France      | 40.67.88.88       | 40.67.89.89
+ EASTC       | Eastern Connection                   | Ann Devon               | Sales Agent                    | 35 King George                                 | London          |               | WX3 6FW     | UK          | (171) 555-0297    | (171) 555-3373
+ ERNSH       | Ernst Handel                         | Roland Mendel           | Sales Manager                  | Kirchgasse 6                                   | Graz            |               | 8010        | Austria     | 7675-3425         | 7675-3426
+ FAMIA       | Familia Arquibaldo                   | Aria Cruz               | Marketing Assistant            | Rua Orós, 92                                   | Sao Paulo       | SP            | 05442-030   | Brazil      | (11) 555-9857     | 
+ FISSA       | FISSA Fabrica Inter. Salchichas S.A. | Diego Roel              | Accounting Manager             | C/ Moralzarzal, 86                             | Madrid          |               | 28034       | Spain       | (91) 555 94 44    | (91) 555 55 93
+ FOLIG       | Folies gourmandes                    | Martine Rancé           | Assistant Sales Agent          | 184, chaussée de Tournai                       | Lille           |               | 59000       | France      | 20.16.10.16       | 20.16.10.17
+ FOLKO       | Folk och fä HB                       | Maria Larsson           | Owner                          | Åkergatan 24                                   | Bräcke          |               | S-844 67    | Sweden      | 0695-34 67 21     | 
+ FRANK       | Frankenversand                       | Peter Franken           | Marketing Manager              | Berliner Platz 43                              | München         |               | 80805       | Germany     | 089-0877310       | 089-0877451
+ FRANR       | France restauration                  | Carine Schmitt          | Marketing Manager              | 54, rue Royale                                 | Nantes          |               | 44000       | France      | 40.32.21.21       | 40.32.21.20
+ FRANS       | Franchi S.p.A.                       | Paolo Accorti           | Sales Representative           | Via Monte Bianco 34                            | Torino          |               | 10100       | Italy       | 011-4988260       | 011-4988261
+ FURIB       | Furia Bacalhau e Frutos do Mar       | Lino Rodriguez          | Sales Manager                  | Jardim das rosas n. 32                         | Lisboa          |               | 1675        | Portugal    | (1) 354-2534      | (1) 354-2535
+ GALED       | Galería del gastrónomo               | Eduardo Saavedra        | Marketing Manager              | Rambla de Cataluña, 23                         | Barcelona       |               | 08022       | Spain       | (93) 203 4560     | (93) 203 4561
+ GODOS       | Godos Cocina Típica                  | José Pedro Freyre       | Sales Manager                  | C/ Romero, 33                                  | Sevilla         |               | 41101       | Spain       | (95) 555 82 82    | 
+ GOURL       | Gourmet Lanchonetes                  | André Fonseca           | Sales Associate                | Av. Brasil, 442                                | Campinas        | SP            | 04876-786   | Brazil      | (11) 555-9482     | 
+ GREAL       | Great Lakes Food Market              | Howard Snyder           | Marketing Manager              | 2732 Baker Blvd.                               | Eugene          | OR            | 97403       | USA         | (503) 555-7555    | 
+ GROSR       | GROSELLA-Restaurante                 | Manuel Pereira          | Owner                          | 5ª Ave. Los Palos Grandes                      | Caracas         | DF            | 1081        | Venezuela   | (2) 283-2951      | (2) 283-3397
+ HANAR       | Hanari Carnes                        | Mario Pontes            | Accounting Manager             | Rua do Paço, 67                                | Rio de Janeiro  | RJ            | 05454-876   | Brazil      | (21) 555-0091     | (21) 555-8765
+ HILAA       | HILARION-Abastos                     | Carlos Hernández        | Sales Representative           | Carrera 22 con Ave. Carlos Soublette #8-35     | San Cristóbal   | Táchira       | 5022        | Venezuela   | (5) 555-1340      | (5) 555-1948
+ HUNGC       | Hungry Coyote Import Store           | Yoshi Latimer           | Sales Representative           | City Center Plaza 516 Main St.                 | Elgin           | OR            | 97827       | USA         | (503) 555-6874    | (503) 555-2376
+ HUNGO       | Hungry Owl All-Night Grocers         | Patricia McKenna        | Sales Associate                | 8 Johnstown Road                               | Cork            | Co. Cork      |             | Ireland     | 2967 542          | 2967 3333
+ ISLAT       | Island Trading                       | Helen Bennett           | Marketing Manager              | Garden House Crowther Way                      | Cowes           | Isle of Wight | PO31 7PJ    | UK          | (198) 555-8888    | 
+ KOENE       | Königlich Essen                      | Philip Cramer           | Sales Associate                | Maubelstr. 90                                  | Brandenburg     |               | 14776       | Germany     | 0555-09876        | 
+ LACOR       | La corne d'abondance                 | Daniel Tonini           | Sales Representative           | 67, avenue de l'Europe                         | Versailles      |               | 78000       | France      | 30.59.84.10       | 30.59.85.11
+ LAMAI       | La maison d'Asie                     | Annette Roulet          | Sales Manager                  | 1 rue Alsace-Lorraine                          | Toulouse        |               | 31000       | France      | 61.77.61.10       | 61.77.61.11
+ LAUGB       | Laughing Bacchus Wine Cellars        | Yoshi Tannamuri         | Marketing Assistant            | 1900 Oak St.                                   | Vancouver       | BC            | V3F 2K1     | Canada      | (604) 555-3392    | (604) 555-7293
+ LAZYK       | Lazy K Kountry Store                 | John Steel              | Marketing Manager              | 12 Orchestra Terrace                           | Walla Walla     | WA            | 99362       | USA         | (509) 555-7969    | (509) 555-6221
+ LEHMS       | Lehmanns Marktstand                  | Renate Messner          | Sales Representative           | Magazinweg 7                                   | Frankfurt a.M.  |               | 60528       | Germany     | 069-0245984       | 069-0245874
+ LETSS       | Let's Stop N Shop                    | Jaime Yorres            | Owner                          | 87 Polk St. Suite 5                            | San Francisco   | CA            | 94117       | USA         | (415) 555-5938    | 
+ LILAS       | LILA-Supermercado                    | Carlos González         | Accounting Manager             | Carrera 52 con Ave. Bolívar #65-98 Llano Largo | Barquisimeto    | Lara          | 3508        | Venezuela   | (9) 331-6954      | (9) 331-7256
+ LINOD       | LINO-Delicateses                     | Felipe Izquierdo        | Owner                          | Ave. 5 de Mayo Porlamar                        | I. de Margarita | Nueva Esparta | 4980        | Venezuela   | (8) 34-56-12      | (8) 34-93-93
+ LONEP       | Lonesome Pine Restaurant             | Fran Wilson             | Sales Manager                  | 89 Chiaroscuro Rd.                             | Portland        | OR            | 97219       | USA         | (503) 555-9573    | (503) 555-9646
+ MAGAA       | Magazzini Alimentari Riuniti         | Giovanni Rovelli        | Marketing Manager              | Via Ludovico il Moro 22                        | Bergamo         |               | 24100       | Italy       | 035-640230        | 035-640231
+ MAISD       | Maison Dewey                         | Catherine Dewey         | Sales Agent                    | Rue Joseph-Bens 532                            | Bruxelles       |               | B-1180      | Belgium     | (02) 201 24 67    | (02) 201 24 68
+ MEREP       | Mère Paillarde                       | Jean Fresnière          | Marketing Assistant            | 43 rue St. Laurent                             | Montréal        | Québec        | H1J 1C3     | Canada      | (514) 555-8054    | (514) 555-8055
+ MORGK       | Morgenstern Gesundkost               | Alexander Feuer         | Marketing Assistant            | Heerstr. 22                                    | Leipzig         |               | 04179       | Germany     | 0342-023176       | 
+ NORTS       | North/South                          | Simon Crowther          | Sales Associate                | South House 300 Queensbridge                   | London          |               | SW7 1RZ     | UK          | (171) 555-7733    | (171) 555-2530
+ OCEAN       | Océano Atlántico Ltda.               | Yvonne Moncada          | Sales Agent                    | Ing. Gustavo Moncada 8585 Piso 20-A            | Buenos Aires    |               | 1010        | Argentina   | (1) 135-5333      | (1) 135-5535
+ OLDWO       | Old World Delicatessen               | Rene Phillips           | Sales Representative           | 2743 Bering St.                                | Anchorage       | AK            | 99508       | USA         | (907) 555-7584    | (907) 555-2880
+ OTTIK       | Ottilies Käseladen                   | Henriette Pfalzheim     | Owner                          | Mehrheimerstr. 369                             | Köln            |               | 50739       | Germany     | 0221-0644327      | 0221-0765721
+ PARIS       | Paris spécialités                    | Marie Bertrand          | Owner                          | 265, boulevard Charonne                        | Paris           |               | 75012       | France      | (1) 42.34.22.66   | (1) 42.34.22.77
+ PERIC       | Pericles Comidas clásicas            | Guillermo Fernández     | Sales Representative           | Calle Dr. Jorge Cash 321                       | México D.F.     |               | 05033       | Mexico      | (5) 552-3745      | (5) 545-3745
+ PICCO       | Piccolo und mehr                     | Georg Pipps             | Sales Manager                  | Geislweg 14                                    | Salzburg        |               | 5020        | Austria     | 6562-9722         | 6562-9723
+ PRINI       | Princesa Isabel Vinhos               | Isabel de Castro        | Sales Representative           | Estrada da saúde n. 58                         | Lisboa          |               | 1756        | Portugal    | (1) 356-5634      | 
+ QUEDE       | Que Delícia                          | Bernardo Batista        | Accounting Manager             | Rua da Panificadora, 12                        | Rio de Janeiro  | RJ            | 02389-673   | Brazil      | (21) 555-4252     | (21) 555-4545
+ QUEEN       | Queen Cozinha                        | Lúcia Carvalho          | Marketing Assistant            | Alameda dos Canàrios, 891                      | Sao Paulo       | SP            | 05487-020   | Brazil      | (11) 555-1189     | 
+ QUICK       | QUICK-Stop                           | Horst Kloss             | Accounting Manager             | Taucherstraße 10                               | Cunewalde       |               | 01307       | Germany     | 0372-035188       | 
+ RANCH       | Rancho grande                        | Sergio Gutiérrez        | Sales Representative           | Av. del Libertador 900                         | Buenos Aires    |               | 1010        | Argentina   | (1) 123-5555      | (1) 123-5556
+ RATTC       | Rattlesnake Canyon Grocery           | Paula Wilson            | Assistant Sales Representative | 2817 Milton Dr.                                | Albuquerque     | NM            | 87110       | USA         | (505) 555-5939    | (505) 555-3620
+ REGGC       | Reggiani Caseifici                   | Maurizio Moroni         | Sales Associate                | Strada Provinciale 124                         | Reggio Emilia   |               | 42100       | Italy       | 0522-556721       | 0522-556722
+ RICAR       | Ricardo Adocicados                   | Janete Limeira          | Assistant Sales Agent          | Av. Copacabana, 267                            | Rio de Janeiro  | RJ            | 02389-890   | Brazil      | (21) 555-3412     | 
+ RICSU       | Richter Supermarkt                   | Michael Holz            | Sales Manager                  | Grenzacherweg 237                              | Genève          |               | 1203        | Switzerland | 0897-034214       | 
+ ROMEY       | Romero y tomillo                     | Alejandra Camino        | Accounting Manager             | Gran Vía, 1                                    | Madrid          |               | 28001       | Spain       | (91) 745 6200     | (91) 745 6210
+ SANTG       | Santé Gourmet                        | Jonas Bergulfsen        | Owner                          | Erling Skakkes gate 78                         | Stavern         |               | 4110        | Norway      | 07-98 92 35       | 07-98 92 47
+ SAVEA       | Save-a-lot Markets                   | Jose Pavarotti          | Sales Representative           | 187 Suffolk Ln.                                | Boise           | ID            | 83720       | USA         | (208) 555-8097    | 
+ SEVES       | Seven Seas Imports                   | Hari Kumar              | Sales Manager                  | 90 Wadhurst Rd.                                | London          |               | OX15 4NB    | UK          | (171) 555-1717    | (171) 555-5646
+ SIMOB       | Simons bistro                        | Jytte Petersen          | Owner                          | Vinbæltet 34                                   | Kobenhavn       |               | 1734        | Denmark     | 31 12 34 56       | 31 13 35 57
+ SPECD       | Spécialités du monde                 | Dominique Perrier       | Marketing Manager              | 25, rue Lauriston                              | Paris           |               | 75016       | France      | (1) 47.55.60.10   | (1) 47.55.60.20
+ SPLIR       | Split Rail Beer & Ale                | Art Braunschweiger      | Sales Manager                  | P.O. Box 555                                   | Lander          | WY            | 82520       | USA         | (307) 555-4680    | (307) 555-6525
+ SUPRD       | Suprêmes délices                     | Pascale Cartrain        | Accounting Manager             | Boulevard Tirou, 255                           | Charleroi       |               | B-6000      | Belgium     | (071) 23 67 22 20 | (071) 23 67 22 21
+ THEBI       | The Big Cheese                       | Liz Nixon               | Marketing Manager              | 89 Jefferson Way Suite 2                       | Portland        | OR            | 97201       | USA         | (503) 555-3612    | 
+ THECR       | The Cracker Box                      | Liu Wong                | Marketing Assistant            | 55 Grizzly Peak Rd.                            | Butte           | MT            | 59801       | USA         | (406) 555-5834    | (406) 555-8083
+ TOMSP       | Toms Spezialitäten                   | Karin Josephs           | Marketing Manager              | Luisenstr. 48                                  | Münster         |               | 44087       | Germany     | 0251-031259       | 0251-035695
+ TORTU       | Tortuga Restaurante                  | Miguel Angel Paolino    | Owner                          | Avda. Azteca 123                               | México D.F.     |               | 05033       | Mexico      | (5) 555-2933      | 
+ TRADH       | Tradição Hipermercados               | Anabela Domingues       | Sales Representative           | Av. Inês de Castro, 414                        | Sao Paulo       | SP            | 05634-030   | Brazil      | (11) 555-2167     | (11) 555-2168
+ TRAIH       | Trail's Head Gourmet Provisioners    | Helvetius Nagy          | Sales Associate                | 722 DaVinci Blvd.                              | Kirkland        | WA            | 98034       | USA         | (206) 555-8257    | (206) 555-2174
+ VAFFE       | Vaffeljernet                         | Palle Ibsen             | Sales Manager                  | Smagsloget 45                                  | Århus           |               | 8200        | Denmark     | 86 21 32 43       | 86 22 33 44
+ VICTE       | Victuailles en stock                 | Mary Saveley            | Sales Agent                    | 2, rue du Commerce                             | Lyon            |               | 69004       | France      | 78.32.54.86       | 78.32.54.87
+ VINET       | Vins et alcools Chevalier            | Paul Henriot            | Accounting Manager             | 59 rue de l'Abbaye                             | Reims           |               | 51100       | France      | 26.47.15.10       | 26.47.15.11
+ WANDK       | Die Wandernde Kuh                    | Rita Müller             | Sales Representative           | Adenauerallee 900                              | Stuttgart       |               | 70563       | Germany     | 0711-020361       | 0711-035428
+ WARTH       | Wartian Herkku                       | Pirkko Koskitalo        | Accounting Manager             | Torikatu 38                                    | Oulu            |               | 90110       | Finland     | 981-443655        | 981-443655
+ WELLI       | Wellington Importadora               | Paula Parente           | Sales Manager                  | Rua do Mercado, 12                             | Resende         | SP            | 08737-363   | Brazil      | (14) 555-8122     | 
+ WHITC       | White Clover Markets                 | Karl Jablonski          | Owner                          | 305 - 14th Ave. S. Suite 3B                    | Seattle         | WA            | 98128       | USA         | (206) 555-4112    | (206) 555-4115
+ WILMK       | Wilman Kala                          | Matti Karttunen         | Owner/Marketing Assistant      | Keskuskatu 45                                  | Helsinki        |               | 21240       | Finland     | 90-224 8858       | 90-224 8858
+ WOLZA       | Wolski  Zajazd                       | Zbyszek Piestrzeniewicz | Owner                          | ul. Filtrowa 68                                | Warszawa        |               | 01-012      | Poland      | (26) 642-7012     | (26) 642-7012
+(91 rows)
+
+SELECT product_name, unit_price
+FROM products;
+           product_name           | unit_price 
+----------------------------------+------------
+ Chai                             |         18
+ Chang                            |         19
+ Aniseed Syrup                    |         10
+ Chef Anton's Cajun Seasoning     |         22
+ Chef Anton's Gumbo Mix           |      21.35
+ Grandma's Boysenberry Spread     |         25
+ Uncle Bob's Organic Dried Pears  |         30
+ Northwoods Cranberry Sauce       |         40
+ Mishi Kobe Niku                  |         97
+ Ikura                            |         31
+ Queso Cabrales                   |         21
+ Queso Manchego La Pastora        |         38
+ Konbu                            |          6
+ Tofu                             |      23.25
+ Genen Shouyu                     |         13
+ Pavlova                          |      17.45
+ Alice Mutton                     |         39
+ Carnarvon Tigers                 |       62.5
+ Teatime Chocolate Biscuits       |        9.2
+ Sir Rodney's Marmalade           |         81
+ Sir Rodney's Scones              |         10
+ Gustaf's Knäckebröd              |         21
+ Tunnbröd                         |          9
+ Guaraná Fantástica               |        4.5
+ NuNuCa Nuß-Nougat-Creme          |         14
+ Gumbär Gummibärchen              |      31.23
+ Schoggi Schokolade               |       43.9
+ Rössle Sauerkraut                |       45.6
+ Thüringer Rostbratwurst          |     123.79
+ Nord-Ost Matjeshering            |      25.89
+ Gorgonzola Telino                |       12.5
+ Mascarpone Fabioli               |         32
+ Geitost                          |        2.5
+ Sasquatch Ale                    |         14
+ Steeleye Stout                   |         18
+ Inlagd Sill                      |         19
+ Gravad lax                       |         26
+ Côte de Blaye                    |      263.5
+ Chartreuse verte                 |         18
+ Boston Crab Meat                 |       18.4
+ Jack's New England Clam Chowder  |       9.65
+ Singaporean Hokkien Fried Mee    |         14
+ Ipoh Coffee                      |         46
+ Gula Malacca                     |      19.45
+ Rogede sild                      |        9.5
+ Spegesild                        |         12
+ Zaanse koeken                    |        9.5
+ Chocolade                        |      12.75
+ Maxilaku                         |         20
+ Valkoinen suklaa                 |      16.25
+ Manjimup Dried Apples            |         53
+ Filo Mix                         |          7
+ Perth Pasties                    |       32.8
+ Tourtière                        |       7.45
+ Pâté chinois                     |         24
+ Gnocchi di nonna Alice           |         38
+ Ravioli Angelo                   |       19.5
+ Escargots de Bourgogne           |      13.25
+ Raclette Courdavault             |         55
+ Camembert Pierrot                |         34
+ Sirop d'érable                   |       28.5
+ Tarte au sucre                   |       49.3
+ Vegie-spread                     |       43.9
+ Wimmers gute Semmelknödel        |      33.25
+ Louisiana Fiery Hot Pepper Sauce |      21.05
+ Louisiana Hot Spiced Okra        |         17
+ Laughing Lumberjack Lager        |         14
+ Scottish Longbreads              |       12.5
+ Gudbrandsdalsost                 |         36
+ Outback Lager                    |         15
+ Flotemysost                      |       21.5
+ Mozzarella di Giovanni           |       34.8
+ Röd Kaviar                       |         15
+ Longlife Tofu                    |         10
+ Rhönbräu Klosterbier             |       7.75
+ Lakkalikööri                     |         18
+ Original Frankfurter grüne Soße  |         13
+(77 rows)
+
+SELECT product_name, unit_price
+FROM products
+WHERE unit_price > 50;
+      product_name       | unit_price 
+-------------------------+------------
+ Mishi Kobe Niku         |         97
+ Carnarvon Tigers        |       62.5
+ Sir Rodney's Marmalade  |         81
+ Thüringer Rostbratwurst |     123.79
+ Côte de Blaye           |      263.5
+ Manjimup Dried Apples   |         53
+ Raclette Courdavault    |         55
+(7 rows)
+
+SELECT company_name, country
+FROM customers
+ORDER BY country;
+             company_name             |   country   
+--------------------------------------+-------------
+ Océano Atlántico Ltda.               | Argentina
+ Cactus Comidas para llevar           | Argentina
+ Rancho grande                        | Argentina
+ Ernst Handel                         | Austria
+ Piccolo und mehr                     | Austria
+ Maison Dewey                         | Belgium
+ Suprêmes délices                     | Belgium
+ Wellington Importadora               | Brazil
+ Hanari Carnes                        | Brazil
+ Gourmet Lanchonetes                  | Brazil
+ Que Delícia                          | Brazil
+ Queen Cozinha                        | Brazil
+ Comércio Mineiro                     | Brazil
+ Tradição Hipermercados               | Brazil
+ Familia Arquibaldo                   | Brazil
+ Ricardo Adocicados                   | Brazil
+ Bottom-Dollar Markets                | Canada
+ Laughing Bacchus Wine Cellars        | Canada
+ Mère Paillarde                       | Canada
+ Simons bistro                        | Denmark
+ Vaffeljernet                         | Denmark
+ Wilman Kala                          | Finland
+ Wartian Herkku                       | Finland
+ Paris spécialités                    | France
+ Blondesddsl père et fils             | France
+ Bon app'                             | France
+ Vins et alcools Chevalier            | France
+ Du monde entier                      | France
+ Victuailles en stock                 | France
+ Folies gourmandes                    | France
+ France restauration                  | France
+ Spécialités du monde                 | France
+ La corne d'abondance                 | France
+ La maison d'Asie                     | France
+ Alfreds Futterkiste                  | Germany
+ Lehmanns Marktstand                  | Germany
+ QUICK-Stop                           | Germany
+ Die Wandernde Kuh                    | Germany
+ Blauer See Delikatessen              | Germany
+ Morgenstern Gesundkost               | Germany
+ Königlich Essen                      | Germany
+ Toms Spezialitäten                   | Germany
+ Ottilies Käseladen                   | Germany
+ Frankenversand                       | Germany
+ Drachenblut Delikatessen             | Germany
+ Hungry Owl All-Night Grocers         | Ireland
+ Reggiani Caseifici                   | Italy
+ Franchi S.p.A.                       | Italy
+ Magazzini Alimentari Riuniti         | Italy
+ Tortuga Restaurante                  | Mexico
+ Ana Trujillo Emparedados y helados   | Mexico
+ Centro comercial Moctezuma           | Mexico
+ Antonio Moreno Taquería              | Mexico
+ Pericles Comidas clásicas            | Mexico
+ Santé Gourmet                        | Norway
+ Wolski  Zajazd                       | Poland
+ Furia Bacalhau e Frutos do Mar       | Portugal
+ Princesa Isabel Vinhos               | Portugal
+ Bólido Comidas preparadas            | Spain
+ Godos Cocina Típica                  | Spain
+ Romero y tomillo                     | Spain
+ Galería del gastrónomo               | Spain
+ FISSA Fabrica Inter. Salchichas S.A. | Spain
+ Berglunds snabbköp                   | Sweden
+ Folk och fä HB                       | Sweden
+ Richter Supermarkt                   | Switzerland
+ Chop-suey Chinese                    | Switzerland
+ Eastern Connection                   | UK
+ Island Trading                       | UK
+ Around the Horn                      | UK
+ Consolidated Holdings                | UK
+ North/South                          | UK
+ Seven Seas Imports                   | UK
+ B's Beverages                        | UK
+ Great Lakes Food Market              | USA
+ Lonesome Pine Restaurant             | USA
+ Let's Stop N Shop                    | USA
+ Lazy K Kountry Store                 | USA
+ Rattlesnake Canyon Grocery           | USA
+ Hungry Coyote Import Store           | USA
+ Save-a-lot Markets                   | USA
+ Old World Delicatessen               | USA
+ Split Rail Beer & Ale                | USA
+ The Big Cheese                       | USA
+ The Cracker Box                      | USA
+ Trail's Head Gourmet Provisioners    | USA
+ White Clover Markets                 | USA
+ HILARION-Abastos                     | Venezuela
+ LINO-Delicateses                     | Venezuela
+ LILA-Supermercado                    | Venezuela
+ GROSELLA-Restaurante                 | Venezuela
+(91 rows)
+
+SELECT COUNT(*) AS total_pedidos
+FROM orders;
+ total_pedidos 
+---------------
+           830
+(1 row)
+
+SELECT product_name, units_in_stock
+FROM products
+WHERE units_in_stock < 10;
+        product_name        | units_in_stock 
+----------------------------+----------------
+ Chef Anton's Gumbo Mix     |              0
+ Northwoods Cranberry Sauce |              6
+ Alice Mutton               |              0
+ Sir Rodney's Scones        |              3
+ Thüringer Rostbratwurst    |              0
+ Gorgonzola Telino          |              0
+ Mascarpone Fabioli         |              9
+ Rogede sild                |              5
+ Perth Pasties              |              0
+ Louisiana Hot Spiced Okra  |              4
+ Scottish Longbreads        |              6
+ Longlife Tofu              |              4
+(12 rows)
+
+SELECT p.product_name, s.company_name AS proveedor
+FROM products p
+JOIN suppliers s ON p.supplier_id = s.supplier_id;
+           product_name           |               proveedor                
+----------------------------------+----------------------------------------
+ Chai                             | Specialty Biscuits, Ltd.
+ Chang                            | Exotic Liquids
+ Aniseed Syrup                    | Exotic Liquids
+ Chef Anton's Cajun Seasoning     | New Orleans Cajun Delights
+ Chef Anton's Gumbo Mix           | New Orleans Cajun Delights
+ Grandma's Boysenberry Spread     | Grandma Kelly's Homestead
+ Uncle Bob's Organic Dried Pears  | Grandma Kelly's Homestead
+ Northwoods Cranberry Sauce       | Grandma Kelly's Homestead
+ Mishi Kobe Niku                  | Tokyo Traders
+ Ikura                            | Tokyo Traders
+ Queso Cabrales                   | Cooperativa de Quesos 'Las Cabras'
+ Queso Manchego La Pastora        | Cooperativa de Quesos 'Las Cabras'
+ Konbu                            | Mayumi's
+ Tofu                             | Mayumi's
+ Genen Shouyu                     | Mayumi's
+ Pavlova                          | Pavlova, Ltd.
+ Alice Mutton                     | Pavlova, Ltd.
+ Carnarvon Tigers                 | Pavlova, Ltd.
+ Teatime Chocolate Biscuits       | Specialty Biscuits, Ltd.
+ Sir Rodney's Marmalade           | Specialty Biscuits, Ltd.
+ Sir Rodney's Scones              | Specialty Biscuits, Ltd.
+ Gustaf's Knäckebröd              | PB Knäckebröd AB
+ Tunnbröd                         | PB Knäckebröd AB
+ Guaraná Fantástica               | Refrescos Americanas LTDA
+ NuNuCa Nuß-Nougat-Creme          | Heli Süßwaren GmbH & Co. KG
+ Gumbär Gummibärchen              | Heli Süßwaren GmbH & Co. KG
+ Schoggi Schokolade               | Heli Süßwaren GmbH & Co. KG
+ Rössle Sauerkraut                | Plutzer Lebensmittelgroßmärkte AG
+ Thüringer Rostbratwurst          | Plutzer Lebensmittelgroßmärkte AG
+ Nord-Ost Matjeshering            | Nord-Ost-Fisch Handelsgesellschaft mbH
+ Gorgonzola Telino                | Formaggi Fortini s.r.l.
+ Mascarpone Fabioli               | Formaggi Fortini s.r.l.
+ Geitost                          | Norske Meierier
+ Sasquatch Ale                    | Bigfoot Breweries
+ Steeleye Stout                   | Bigfoot Breweries
+ Inlagd Sill                      | Svensk Sjöföda AB
+ Gravad lax                       | Svensk Sjöföda AB
+ Côte de Blaye                    | Aux joyeux ecclésiastiques
+ Chartreuse verte                 | Aux joyeux ecclésiastiques
+ Boston Crab Meat                 | New England Seafood Cannery
+ Jack's New England Clam Chowder  | New England Seafood Cannery
+ Singaporean Hokkien Fried Mee    | Leka Trading
+ Ipoh Coffee                      | Leka Trading
+ Gula Malacca                     | Leka Trading
+ Rogede sild                      | Lyngbysild
+ Spegesild                        | Lyngbysild
+ Zaanse koeken                    | Zaanse Snoepfabriek
+ Chocolade                        | Zaanse Snoepfabriek
+ Maxilaku                         | Karkki Oy
+ Valkoinen suklaa                 | Karkki Oy
+ Manjimup Dried Apples            | G'day, Mate
+ Filo Mix                         | G'day, Mate
+ Perth Pasties                    | G'day, Mate
+ Tourtière                        | Ma Maison
+ Pâté chinois                     | Ma Maison
+ Gnocchi di nonna Alice           | Pasta Buttini s.r.l.
+ Ravioli Angelo                   | Pasta Buttini s.r.l.
+ Escargots de Bourgogne           | Escargots Nouveaux
+ Raclette Courdavault             | Gai pâturage
+ Camembert Pierrot                | Gai pâturage
+ Sirop d'érable                   | Forêts d'érables
+ Tarte au sucre                   | Forêts d'érables
+ Vegie-spread                     | Pavlova, Ltd.
+ Wimmers gute Semmelknödel        | Plutzer Lebensmittelgroßmärkte AG
+ Louisiana Fiery Hot Pepper Sauce | New Orleans Cajun Delights
+ Louisiana Hot Spiced Okra        | New Orleans Cajun Delights
+ Laughing Lumberjack Lager        | Bigfoot Breweries
+ Scottish Longbreads              | Specialty Biscuits, Ltd.
+ Gudbrandsdalsost                 | Norske Meierier
+ Outback Lager                    | Pavlova, Ltd.
+ Flotemysost                      | Norske Meierier
+ Mozzarella di Giovanni           | Formaggi Fortini s.r.l.
+ Röd Kaviar                       | Svensk Sjöföda AB
+ Longlife Tofu                    | Tokyo Traders
+ Rhönbräu Klosterbier             | Plutzer Lebensmittelgroßmärkte AG
+ Lakkalikööri                     | Karkki Oy
+ Original Frankfurter grüne Soße  | Plutzer Lebensmittelgroßmärkte AG
+(77 rows)
+
+SELECT p.product_name, c.category_name, p.unit_price
+FROM products p
+JOIN categories c ON p.category_id = c.category_id
+WHERE p.unit_price > 50;
+      product_name       | category_name  | unit_price 
+-------------------------+----------------+------------
+ Mishi Kobe Niku         | Meat/Poultry   |         97
+ Carnarvon Tigers        | Seafood        |       62.5
+ Sir Rodney's Marmalade  | Confections    |         81
+ Thüringer Rostbratwurst | Meat/Poultry   |     123.79
+ Côte de Blaye           | Beverages      |      263.5
+ Manjimup Dried Apples   | Produce        |         53
+ Raclette Courdavault    | Dairy Products |         55
+(7 rows)
+
+SELECT o.order_id,
+       c.company_name AS cliente,
+       e.first_name || ' ' || e.last_name AS empleado
+FROM orders o
+JOIN customers c ON o.customer_id = c.customer_id
+JOIN employees e ON o.employee_id = e.employee_id;
+ order_id |              cliente               |     empleado     
+----------+------------------------------------+------------------
+    10248 | Vins et alcools Chevalier          | Steven Buchanan
+    10249 | Toms Spezialitäten                 | Michael Suyama
+    10250 | Hanari Carnes                      | Margaret Peacock
+    10251 | Victuailles en stock               | Janet Leverling
+    10252 | Suprêmes délices                   | Margaret Peacock
+    10253 | Hanari Carnes                      | Janet Leverling
+    10254 | Chop-suey Chinese                  | Steven Buchanan
+    10255 | Richter Supermarkt                 | Anne Dodsworth
+    10256 | Wellington Importadora             | Janet Leverling
+    10257 | HILARION-Abastos                   | Margaret Peacock
+    10258 | Ernst Handel                       | Nancy Davolio
+    10259 | Centro comercial Moctezuma         | Margaret Peacock
+    10260 | Ottilies Käseladen                 | Margaret Peacock
+    10261 | Que Delícia                        | Margaret Peacock
+    10262 | Rattlesnake Canyon Grocery         | Laura Callahan
+    10263 | Ernst Handel                       | Anne Dodsworth
+    10264 | Folk och fä HB                     | Michael Suyama
+    10265 | Blondesddsl père et fils           | Andrew Fuller
+    10266 | Wartian Herkku                     | Janet Leverling
+    10267 | Frankenversand                     | Margaret Peacock
+    10268 | GROSELLA-Restaurante               | Laura Callahan
+    10269 | White Clover Markets               | Steven Buchanan
+    10270 | Wartian Herkku                     | Nancy Davolio
+    10271 | Split Rail Beer & Ale              | Michael Suyama
+    10272 | Rattlesnake Canyon Grocery         | Michael Suyama
+    10273 | QUICK-Stop                         | Janet Leverling
+    10274 | Vins et alcools Chevalier          | Michael Suyama
+    10275 | Magazzini Alimentari Riuniti       | Nancy Davolio
+    10276 | Tortuga Restaurante                | Laura Callahan
+    10277 | Morgenstern Gesundkost             | Andrew Fuller
+    10278 | Berglunds snabbköp                 | Laura Callahan
+    10279 | Lehmanns Marktstand                | Laura Callahan
+    10280 | Berglunds snabbköp                 | Andrew Fuller
+    10281 | Romero y tomillo                   | Margaret Peacock
+    10282 | Romero y tomillo                   | Margaret Peacock
+    10283 | LILA-Supermercado                  | Janet Leverling
+    10284 | Lehmanns Marktstand                | Margaret Peacock
+    10285 | QUICK-Stop                         | Nancy Davolio
+    10286 | QUICK-Stop                         | Laura Callahan
+    10287 | Ricardo Adocicados                 | Laura Callahan
+    10288 | Reggiani Caseifici                 | Margaret Peacock
+    10289 | B's Beverages                      | Robert King
+    10290 | Comércio Mineiro                   | Laura Callahan
+    10291 | Que Delícia                        | Michael Suyama
+    10292 | Tradição Hipermercados             | Nancy Davolio
+    10293 | Tortuga Restaurante                | Nancy Davolio
+    10294 | Rattlesnake Canyon Grocery         | Margaret Peacock
+    10295 | Vins et alcools Chevalier          | Andrew Fuller
+    10296 | LILA-Supermercado                  | Michael Suyama
+    10297 | Blondesddsl père et fils           | Steven Buchanan
+    10298 | Hungry Owl All-Night Grocers       | Michael Suyama
+    10299 | Ricardo Adocicados                 | Margaret Peacock
+    10300 | Magazzini Alimentari Riuniti       | Andrew Fuller
+    10301 | Die Wandernde Kuh                  | Laura Callahan
+    10302 | Suprêmes délices                   | Margaret Peacock
+    10303 | Godos Cocina Típica                | Robert King
+    10304 | Tortuga Restaurante                | Nancy Davolio
+    10305 | Old World Delicatessen             | Laura Callahan
+    10306 | Romero y tomillo                   | Nancy Davolio
+    10307 | Lonesome Pine Restaurant           | Andrew Fuller
+    10308 | Ana Trujillo Emparedados y helados | Robert King
+    10309 | Hungry Owl All-Night Grocers       | Janet Leverling
+    10310 | The Big Cheese                     | Laura Callahan
+    10311 | Du monde entier                    | Nancy Davolio
+    10312 | Die Wandernde Kuh                  | Andrew Fuller
+    10313 | QUICK-Stop                         | Andrew Fuller
+    10314 | Rattlesnake Canyon Grocery         | Nancy Davolio
+    10315 | Island Trading                     | Margaret Peacock
+    10316 | Rattlesnake Canyon Grocery         | Nancy Davolio
+    10317 | Lonesome Pine Restaurant           | Michael Suyama
+    10318 | Island Trading                     | Laura Callahan
+    10319 | Tortuga Restaurante                | Robert King
+    10320 | Wartian Herkku                     | Steven Buchanan
+    10321 | Island Trading                     | Janet Leverling
+    10322 | Pericles Comidas clásicas          | Robert King
+    10323 | Königlich Essen                    | Margaret Peacock
+    10324 | Save-a-lot Markets                 | Anne Dodsworth
+    10325 | Königlich Essen                    | Nancy Davolio
+    10326 | Bólido Comidas preparadas          | Margaret Peacock
+    10327 | Folk och fä HB                     | Andrew Fuller
+    10328 | Furia Bacalhau e Frutos do Mar     | Margaret Peacock
+    10329 | Split Rail Beer & Ale              | Margaret Peacock
+    10330 | LILA-Supermercado                  | Janet Leverling
+    10331 | Bon app'                           | Anne Dodsworth
+    10332 | Mère Paillarde                     | Janet Leverling
+    10333 | Wartian Herkku                     | Steven Buchanan
+    10334 | Victuailles en stock               | Laura Callahan
+    10335 | Hungry Owl All-Night Grocers       | Robert King
+    10336 | Princesa Isabel Vinhos             | Robert King
+    10337 | Frankenversand                     | Margaret Peacock
+    10338 | Old World Delicatessen             | Margaret Peacock
+    10339 | Mère Paillarde                     | Andrew Fuller
+    10340 | Bon app'                           | Nancy Davolio
+    10341 | Simons bistro                      | Robert King
+    10342 | Frankenversand                     | Margaret Peacock
+    10343 | Lehmanns Marktstand                | Margaret Peacock
+    10344 | White Clover Markets               | Margaret Peacock
+    10345 | QUICK-Stop                         | Andrew Fuller
+    10346 | Rattlesnake Canyon Grocery         | Janet Leverling
+    10347 | Familia Arquibaldo                 | Margaret Peacock
+    10348 | Die Wandernde Kuh                  | Margaret Peacock
+    10349 | Split Rail Beer & Ale              | Robert King
+    10350 | La maison d'Asie                   | Michael Suyama
+    10351 | Ernst Handel                       | Nancy Davolio
+    10352 | Furia Bacalhau e Frutos do Mar     | Janet Leverling
+    10353 | Piccolo und mehr                   | Robert King
+    10354 | Pericles Comidas clásicas          | Laura Callahan
+    10355 | Around the Horn                    | Michael Suyama
+    10356 | Die Wandernde Kuh                  | Michael Suyama
+    10357 | LILA-Supermercado                  | Nancy Davolio
+    10358 | La maison d'Asie                   | Steven Buchanan
+    10359 | Seven Seas Imports                 | Steven Buchanan
+    10360 | Blondesddsl père et fils           | Margaret Peacock
+    10361 | QUICK-Stop                         | Nancy Davolio
+    10362 | Bon app'                           | Janet Leverling
+    10363 | Drachenblut Delikatessen           | Margaret Peacock
+    10364 | Eastern Connection                 | Nancy Davolio
+    10365 | Antonio Moreno Taquería            | Janet Leverling
+    10366 | Galería del gastrónomo             | Laura Callahan
+    10367 | Vaffeljernet                       | Robert King
+    10368 | Ernst Handel                       | Andrew Fuller
+    10369 | Split Rail Beer & Ale              | Laura Callahan
+    10370 | Chop-suey Chinese                  | Michael Suyama
+    10371 | La maison d'Asie                   | Nancy Davolio
+    10372 | Queen Cozinha                      | Steven Buchanan
+    10373 | Hungry Owl All-Night Grocers       | Margaret Peacock
+    10374 | Wolski  Zajazd                     | Nancy Davolio
+    10375 | Hungry Coyote Import Store         | Janet Leverling
+    10376 | Mère Paillarde                     | Nancy Davolio
+    10377 | Seven Seas Imports                 | Nancy Davolio
+    10378 | Folk och fä HB                     | Steven Buchanan
+    10379 | Que Delícia                        | Andrew Fuller
+    10380 | Hungry Owl All-Night Grocers       | Laura Callahan
+    10381 | LILA-Supermercado                  | Janet Leverling
+    10382 | Ernst Handel                       | Margaret Peacock
+    10383 | Around the Horn                    | Laura Callahan
+    10384 | Berglunds snabbköp                 | Janet Leverling
+    10385 | Split Rail Beer & Ale              | Nancy Davolio
+    10386 | Familia Arquibaldo                 | Anne Dodsworth
+    10387 | Santé Gourmet                      | Nancy Davolio
+    10388 | Seven Seas Imports                 | Andrew Fuller
+    10389 | Bottom-Dollar Markets              | Margaret Peacock
+    10390 | Ernst Handel                       | Michael Suyama
+    10391 | Drachenblut Delikatessen           | Janet Leverling
+    10392 | Piccolo und mehr                   | Andrew Fuller
+    10393 | Save-a-lot Markets                 | Nancy Davolio
+    10394 | Hungry Coyote Import Store         | Nancy Davolio
+    10395 | HILARION-Abastos                   | Michael Suyama
+    10396 | Frankenversand                     | Nancy Davolio
+    10397 | Princesa Isabel Vinhos             | Steven Buchanan
+    10398 | Save-a-lot Markets                 | Andrew Fuller
+    10399 | Vaffeljernet                       | Laura Callahan
+    10400 | Eastern Connection                 | Nancy Davolio
+    10401 | Rattlesnake Canyon Grocery         | Nancy Davolio
+    10402 | Ernst Handel                       | Laura Callahan
+    10403 | Ernst Handel                       | Margaret Peacock
+    10404 | Magazzini Alimentari Riuniti       | Andrew Fuller
+    10405 | LINO-Delicateses                   | Nancy Davolio
+    10406 | Queen Cozinha                      | Robert King
+    10407 | Ottilies Käseladen                 | Andrew Fuller
+    10408 | Folies gourmandes                  | Laura Callahan
+    10409 | Océano Atlántico Ltda.             | Janet Leverling
+    10410 | Bottom-Dollar Markets              | Janet Leverling
+    10411 | Bottom-Dollar Markets              | Anne Dodsworth
+    10412 | Wartian Herkku                     | Laura Callahan
+    10413 | La maison d'Asie                   | Janet Leverling
+    10414 | Familia Arquibaldo                 | Andrew Fuller
+    10415 | Hungry Coyote Import Store         | Janet Leverling
+    10416 | Wartian Herkku                     | Laura Callahan
+    10417 | Simons bistro                      | Margaret Peacock
+    10418 | QUICK-Stop                         | Margaret Peacock
+    10419 | Richter Supermarkt                 | Margaret Peacock
+    10420 | Wellington Importadora             | Janet Leverling
+    10421 | Que Delícia                        | Laura Callahan
+    10422 | Franchi S.p.A.                     | Andrew Fuller
+    10423 | Gourmet Lanchonetes                | Michael Suyama
+    10424 | Mère Paillarde                     | Robert King
+    10425 | La maison d'Asie                   | Michael Suyama
+    10426 | Galería del gastrónomo             | Margaret Peacock
+    10427 | Piccolo und mehr                   | Margaret Peacock
+    10428 | Reggiani Caseifici                 | Robert King
+    10429 | Hungry Owl All-Night Grocers       | Janet Leverling
+    10430 | Ernst Handel                       | Margaret Peacock
+    10431 | Bottom-Dollar Markets              | Margaret Peacock
+    10432 | Split Rail Beer & Ale              | Janet Leverling
+    10433 | Princesa Isabel Vinhos             | Janet Leverling
+    10434 | Folk och fä HB                     | Janet Leverling
+    10435 | Consolidated Holdings              | Laura Callahan
+    10436 | Blondesddsl père et fils           | Janet Leverling
+    10437 | Wartian Herkku                     | Laura Callahan
+    10438 | Toms Spezialitäten                 | Janet Leverling
+    10439 | Mère Paillarde                     | Michael Suyama
+    10440 | Save-a-lot Markets                 | Margaret Peacock
+    10441 | Old World Delicatessen             | Janet Leverling
+    10442 | Ernst Handel                       | Janet Leverling
+    10443 | Reggiani Caseifici                 | Laura Callahan
+    10444 | Berglunds snabbköp                 | Janet Leverling
+    10445 | Berglunds snabbköp                 | Janet Leverling
+    10446 | Toms Spezialitäten                 | Michael Suyama
+    10447 | Ricardo Adocicados                 | Margaret Peacock
+    10448 | Rancho grande                      | Margaret Peacock
+    10449 | Blondesddsl père et fils           | Janet Leverling
+    10450 | Victuailles en stock               | Laura Callahan
+    10451 | QUICK-Stop                         | Margaret Peacock
+    10452 | Save-a-lot Markets                 | Laura Callahan
+    10453 | Around the Horn                    | Nancy Davolio
+    10454 | La maison d'Asie                   | Margaret Peacock
+    10455 | Wartian Herkku                     | Laura Callahan
+    10456 | Königlich Essen                    | Laura Callahan
+    10457 | Königlich Essen                    | Andrew Fuller
+    10458 | Suprêmes délices                   | Robert King
+    10459 | Victuailles en stock               | Margaret Peacock
+    10460 | Folk och fä HB                     | Laura Callahan
+    10461 | LILA-Supermercado                  | Nancy Davolio
+    10462 | Consolidated Holdings              | Andrew Fuller
+    10463 | Suprêmes délices                   | Steven Buchanan
+    10464 | Furia Bacalhau e Frutos do Mar     | Margaret Peacock
+    10465 | Vaffeljernet                       | Nancy Davolio
+    10466 | Comércio Mineiro                   | Margaret Peacock
+    10467 | Magazzini Alimentari Riuniti       | Laura Callahan
+    10468 | Königlich Essen                    | Janet Leverling
+    10469 | White Clover Markets               | Nancy Davolio
+    10470 | Bon app'                           | Margaret Peacock
+    10471 | B's Beverages                      | Andrew Fuller
+    10472 | Seven Seas Imports                 | Laura Callahan
+    10473 | Island Trading                     | Nancy Davolio
+    10474 | Pericles Comidas clásicas          | Steven Buchanan
+    10475 | Suprêmes délices                   | Anne Dodsworth
+    10476 | HILARION-Abastos                   | Laura Callahan
+    10477 | Princesa Isabel Vinhos             | Steven Buchanan
+    10478 | Victuailles en stock               | Andrew Fuller
+    10479 | Rattlesnake Canyon Grocery         | Janet Leverling
+    10480 | Folies gourmandes                  | Michael Suyama
+    10481 | Ricardo Adocicados                 | Laura Callahan
+    10482 | Lazy K Kountry Store               | Nancy Davolio
+    10483 | White Clover Markets               | Robert King
+    10484 | B's Beverages                      | Janet Leverling
+    10485 | LINO-Delicateses                   | Margaret Peacock
+    10486 | HILARION-Abastos                   | Nancy Davolio
+    10487 | Queen Cozinha                      | Andrew Fuller
+    10488 | Frankenversand                     | Laura Callahan
+    10489 | Piccolo und mehr                   | Michael Suyama
+    10490 | HILARION-Abastos                   | Robert King
+    10491 | Furia Bacalhau e Frutos do Mar     | Laura Callahan
+    10492 | Bottom-Dollar Markets              | Janet Leverling
+    10493 | La maison d'Asie                   | Margaret Peacock
+    10494 | Comércio Mineiro                   | Margaret Peacock
+    10495 | Laughing Bacchus Wine Cellars      | Janet Leverling
+    10496 | Tradição Hipermercados             | Robert King
+    10497 | Lehmanns Marktstand                | Robert King
+    10498 | HILARION-Abastos                   | Laura Callahan
+    10499 | LILA-Supermercado                  | Margaret Peacock
+    10500 | La maison d'Asie                   | Michael Suyama
+    10501 | Blauer See Delikatessen            | Anne Dodsworth
+    10502 | Pericles Comidas clásicas          | Andrew Fuller
+    10503 | Hungry Owl All-Night Grocers       | Michael Suyama
+    10504 | White Clover Markets               | Margaret Peacock
+    10505 | Mère Paillarde                     | Janet Leverling
+    10506 | Königlich Essen                    | Anne Dodsworth
+    10507 | Antonio Moreno Taquería            | Robert King
+    10508 | Ottilies Käseladen                 | Nancy Davolio
+    10509 | Blauer See Delikatessen            | Margaret Peacock
+    10510 | Save-a-lot Markets                 | Michael Suyama
+    10511 | Bon app'                           | Margaret Peacock
+    10512 | Familia Arquibaldo                 | Robert King
+    10513 | Die Wandernde Kuh                  | Robert King
+    10514 | Ernst Handel                       | Janet Leverling
+    10515 | QUICK-Stop                         | Andrew Fuller
+    10516 | Hungry Owl All-Night Grocers       | Andrew Fuller
+    10517 | North/South                        | Janet Leverling
+    10518 | Tortuga Restaurante                | Margaret Peacock
+    10519 | Chop-suey Chinese                  | Michael Suyama
+    10520 | Santé Gourmet                      | Robert King
+    10521 | Cactus Comidas para llevar         | Laura Callahan
+    10522 | Lehmanns Marktstand                | Margaret Peacock
+    10523 | Seven Seas Imports                 | Robert King
+    10524 | Berglunds snabbköp                 | Nancy Davolio
+    10525 | Bon app'                           | Nancy Davolio
+    10526 | Wartian Herkku                     | Margaret Peacock
+    10527 | QUICK-Stop                         | Robert King
+    10528 | Great Lakes Food Market            | Michael Suyama
+    10529 | Maison Dewey                       | Steven Buchanan
+    10530 | Piccolo und mehr                   | Janet Leverling
+    10531 | Océano Atlántico Ltda.             | Robert King
+    10532 | Eastern Connection                 | Robert King
+    10533 | Folk och fä HB                     | Laura Callahan
+    10534 | Lehmanns Marktstand                | Laura Callahan
+    10535 | Antonio Moreno Taquería            | Margaret Peacock
+    10536 | Lehmanns Marktstand                | Janet Leverling
+    10537 | Richter Supermarkt                 | Nancy Davolio
+    10538 | B's Beverages                      | Anne Dodsworth
+    10539 | B's Beverages                      | Michael Suyama
+    10540 | QUICK-Stop                         | Janet Leverling
+    10541 | Hanari Carnes                      | Andrew Fuller
+    10542 | Königlich Essen                    | Nancy Davolio
+    10543 | LILA-Supermercado                  | Laura Callahan
+    10544 | Lonesome Pine Restaurant           | Margaret Peacock
+    10545 | Lazy K Kountry Store               | Laura Callahan
+    10546 | Victuailles en stock               | Nancy Davolio
+    10547 | Seven Seas Imports                 | Janet Leverling
+    10548 | Toms Spezialitäten                 | Janet Leverling
+    10549 | QUICK-Stop                         | Steven Buchanan
+    10550 | Godos Cocina Típica                | Robert King
+    10551 | Furia Bacalhau e Frutos do Mar     | Margaret Peacock
+    10552 | HILARION-Abastos                   | Andrew Fuller
+    10553 | Wartian Herkku                     | Andrew Fuller
+    10554 | Ottilies Käseladen                 | Margaret Peacock
+    10555 | Save-a-lot Markets                 | Michael Suyama
+    10556 | Simons bistro                      | Andrew Fuller
+    10557 | Lehmanns Marktstand                | Anne Dodsworth
+    10558 | Around the Horn                    | Nancy Davolio
+    10559 | Blondesddsl père et fils           | Michael Suyama
+    10560 | Frankenversand                     | Laura Callahan
+    10561 | Folk och fä HB                     | Andrew Fuller
+    10562 | Reggiani Caseifici                 | Nancy Davolio
+    10563 | Ricardo Adocicados                 | Andrew Fuller
+    10564 | Rattlesnake Canyon Grocery         | Margaret Peacock
+    10565 | Mère Paillarde                     | Laura Callahan
+    10566 | Blondesddsl père et fils           | Anne Dodsworth
+    10567 | Hungry Owl All-Night Grocers       | Nancy Davolio
+    10568 | Galería del gastrónomo             | Janet Leverling
+    10569 | Rattlesnake Canyon Grocery         | Steven Buchanan
+    10570 | Mère Paillarde                     | Janet Leverling
+    10571 | Ernst Handel                       | Laura Callahan
+    10572 | Berglunds snabbköp                 | Janet Leverling
+    10573 | Antonio Moreno Taquería            | Robert King
+    10574 | Trail's Head Gourmet Provisioners  | Margaret Peacock
+    10575 | Morgenstern Gesundkost             | Steven Buchanan
+    10576 | Tortuga Restaurante                | Janet Leverling
+    10577 | Trail's Head Gourmet Provisioners  | Anne Dodsworth
+    10578 | B's Beverages                      | Margaret Peacock
+    10579 | Let's Stop N Shop                  | Nancy Davolio
+    10580 | Ottilies Käseladen                 | Margaret Peacock
+    10581 | Familia Arquibaldo                 | Janet Leverling
+    10582 | Blauer See Delikatessen            | Janet Leverling
+    10583 | Wartian Herkku                     | Andrew Fuller
+    10584 | Blondesddsl père et fils           | Margaret Peacock
+    10585 | Wellington Importadora             | Robert King
+    10586 | Reggiani Caseifici                 | Anne Dodsworth
+    10587 | Que Delícia                        | Nancy Davolio
+    10588 | QUICK-Stop                         | Andrew Fuller
+    10589 | Great Lakes Food Market            | Laura Callahan
+    10590 | Mère Paillarde                     | Margaret Peacock
+    10591 | Vaffeljernet                       | Nancy Davolio
+    10592 | Lehmanns Marktstand                | Janet Leverling
+    10593 | Lehmanns Marktstand                | Robert King
+    10594 | Old World Delicatessen             | Janet Leverling
+    10595 | Ernst Handel                       | Andrew Fuller
+    10596 | White Clover Markets               | Laura Callahan
+    10597 | Piccolo und mehr                   | Robert King
+    10598 | Rattlesnake Canyon Grocery         | Nancy Davolio
+    10599 | B's Beverages                      | Michael Suyama
+    10600 | Hungry Coyote Import Store         | Margaret Peacock
+    10601 | HILARION-Abastos                   | Robert King
+    10602 | Vaffeljernet                       | Laura Callahan
+    10603 | Save-a-lot Markets                 | Laura Callahan
+    10604 | Furia Bacalhau e Frutos do Mar     | Nancy Davolio
+    10605 | Mère Paillarde                     | Nancy Davolio
+    10606 | Tradição Hipermercados             | Margaret Peacock
+    10607 | Save-a-lot Markets                 | Steven Buchanan
+    10608 | Toms Spezialitäten                 | Margaret Peacock
+    10609 | Du monde entier                    | Robert King
+    10610 | La maison d'Asie                   | Laura Callahan
+    10611 | Wolski  Zajazd                     | Michael Suyama
+    10612 | Save-a-lot Markets                 | Nancy Davolio
+    10613 | HILARION-Abastos                   | Margaret Peacock
+    10614 | Blauer See Delikatessen            | Laura Callahan
+    10615 | Wilman Kala                        | Andrew Fuller
+    10616 | Great Lakes Food Market            | Nancy Davolio
+    10617 | Great Lakes Food Market            | Margaret Peacock
+    10618 | Mère Paillarde                     | Nancy Davolio
+    10619 | Mère Paillarde                     | Janet Leverling
+    10620 | Laughing Bacchus Wine Cellars      | Andrew Fuller
+    10621 | Island Trading                     | Margaret Peacock
+    10622 | Ricardo Adocicados                 | Margaret Peacock
+    10623 | Frankenversand                     | Laura Callahan
+    10624 | The Cracker Box                    | Margaret Peacock
+    10625 | Ana Trujillo Emparedados y helados | Janet Leverling
+    10626 | Berglunds snabbköp                 | Nancy Davolio
+    10627 | Save-a-lot Markets                 | Laura Callahan
+    10628 | Blondesddsl père et fils           | Margaret Peacock
+    10629 | Godos Cocina Típica                | Margaret Peacock
+    10630 | Königlich Essen                    | Nancy Davolio
+    10631 | La maison d'Asie                   | Laura Callahan
+    10632 | Die Wandernde Kuh                  | Laura Callahan
+    10633 | Ernst Handel                       | Robert King
+    10634 | Folies gourmandes                  | Margaret Peacock
+    10635 | Magazzini Alimentari Riuniti       | Laura Callahan
+    10636 | Wartian Herkku                     | Margaret Peacock
+    10637 | Queen Cozinha                      | Michael Suyama
+    10638 | LINO-Delicateses                   | Janet Leverling
+    10639 | Santé Gourmet                      | Robert King
+    10640 | Die Wandernde Kuh                  | Margaret Peacock
+    10641 | HILARION-Abastos                   | Margaret Peacock
+    10642 | Simons bistro                      | Robert King
+    10643 | Alfreds Futterkiste                | Michael Suyama
+    10644 | Wellington Importadora             | Janet Leverling
+    10645 | Hanari Carnes                      | Margaret Peacock
+    10646 | Hungry Owl All-Night Grocers       | Anne Dodsworth
+    10647 | Que Delícia                        | Margaret Peacock
+    10648 | Ricardo Adocicados                 | Steven Buchanan
+    10649 | Maison Dewey                       | Steven Buchanan
+    10650 | Familia Arquibaldo                 | Steven Buchanan
+    10651 | Die Wandernde Kuh                  | Laura Callahan
+    10652 | Gourmet Lanchonetes                | Margaret Peacock
+    10653 | Frankenversand                     | Nancy Davolio
+    10654 | Berglunds snabbköp                 | Steven Buchanan
+    10655 | Reggiani Caseifici                 | Nancy Davolio
+    10656 | Great Lakes Food Market            | Michael Suyama
+    10657 | Save-a-lot Markets                 | Andrew Fuller
+    10658 | QUICK-Stop                         | Margaret Peacock
+    10659 | Queen Cozinha                      | Robert King
+    10660 | Hungry Coyote Import Store         | Laura Callahan
+    10661 | Hungry Owl All-Night Grocers       | Robert King
+    10662 | Lonesome Pine Restaurant           | Janet Leverling
+    10663 | Bon app'                           | Andrew Fuller
+    10664 | Furia Bacalhau e Frutos do Mar     | Nancy Davolio
+    10665 | Lonesome Pine Restaurant           | Nancy Davolio
+    10666 | Richter Supermarkt                 | Robert King
+    10667 | Ernst Handel                       | Robert King
+    10668 | Die Wandernde Kuh                  | Nancy Davolio
+    10669 | Simons bistro                      | Andrew Fuller
+    10670 | Frankenversand                     | Margaret Peacock
+    10671 | France restauration                | Nancy Davolio
+    10672 | Berglunds snabbköp                 | Anne Dodsworth
+    10673 | Wilman Kala                        | Andrew Fuller
+    10674 | Island Trading                     | Margaret Peacock
+    10675 | Frankenversand                     | Steven Buchanan
+    10676 | Tortuga Restaurante                | Andrew Fuller
+    10677 | Antonio Moreno Taquería            | Nancy Davolio
+    10678 | Save-a-lot Markets                 | Robert King
+    10679 | Blondesddsl père et fils           | Laura Callahan
+    10680 | Old World Delicatessen             | Nancy Davolio
+    10681 | Great Lakes Food Market            | Janet Leverling
+    10682 | Antonio Moreno Taquería            | Janet Leverling
+    10683 | Du monde entier                    | Andrew Fuller
+    10684 | Ottilies Käseladen                 | Janet Leverling
+    10685 | Gourmet Lanchonetes                | Margaret Peacock
+    10686 | Piccolo und mehr                   | Andrew Fuller
+    10687 | Hungry Owl All-Night Grocers       | Anne Dodsworth
+    10688 | Vaffeljernet                       | Margaret Peacock
+    10689 | Berglunds snabbköp                 | Nancy Davolio
+    10690 | Hanari Carnes                      | Nancy Davolio
+    10691 | QUICK-Stop                         | Andrew Fuller
+    10692 | Alfreds Futterkiste                | Margaret Peacock
+    10693 | White Clover Markets               | Janet Leverling
+    10694 | QUICK-Stop                         | Laura Callahan
+    10695 | Wilman Kala                        | Robert King
+    10696 | White Clover Markets               | Laura Callahan
+    10697 | LINO-Delicateses                   | Janet Leverling
+    10698 | Ernst Handel                       | Margaret Peacock
+    10699 | Morgenstern Gesundkost             | Janet Leverling
+    10700 | Save-a-lot Markets                 | Janet Leverling
+    10701 | Hungry Owl All-Night Grocers       | Michael Suyama
+    10702 | Alfreds Futterkiste                | Margaret Peacock
+    10703 | Folk och fä HB                     | Michael Suyama
+    10704 | Queen Cozinha                      | Michael Suyama
+    10705 | HILARION-Abastos                   | Anne Dodsworth
+    10706 | Old World Delicatessen             | Laura Callahan
+    10707 | Around the Horn                    | Margaret Peacock
+    10708 | The Big Cheese                     | Michael Suyama
+    10709 | Gourmet Lanchonetes                | Nancy Davolio
+    10710 | Franchi S.p.A.                     | Nancy Davolio
+    10711 | Save-a-lot Markets                 | Steven Buchanan
+    10712 | Hungry Owl All-Night Grocers       | Janet Leverling
+    10713 | Save-a-lot Markets                 | Nancy Davolio
+    10714 | Save-a-lot Markets                 | Steven Buchanan
+    10715 | Bon app'                           | Janet Leverling
+    10716 | Rancho grande                      | Margaret Peacock
+    10717 | Frankenversand                     | Nancy Davolio
+    10718 | Königlich Essen                    | Nancy Davolio
+    10719 | Let's Stop N Shop                  | Laura Callahan
+    10720 | Que Delícia                        | Laura Callahan
+    10721 | QUICK-Stop                         | Steven Buchanan
+    10722 | Save-a-lot Markets                 | Laura Callahan
+    10723 | White Clover Markets               | Janet Leverling
+    10724 | Mère Paillarde                     | Laura Callahan
+    10725 | Familia Arquibaldo                 | Margaret Peacock
+    10726 | Eastern Connection                 | Margaret Peacock
+    10727 | Reggiani Caseifici                 | Andrew Fuller
+    10728 | Queen Cozinha                      | Margaret Peacock
+    10729 | LINO-Delicateses                   | Laura Callahan
+    10730 | Bon app'                           | Steven Buchanan
+    10731 | Chop-suey Chinese                  | Robert King
+    10732 | Bon app'                           | Janet Leverling
+    10733 | Berglunds snabbköp                 | Nancy Davolio
+    10734 | Gourmet Lanchonetes                | Andrew Fuller
+    10735 | Let's Stop N Shop                  | Michael Suyama
+    10736 | Hungry Owl All-Night Grocers       | Anne Dodsworth
+    10737 | Vins et alcools Chevalier          | Andrew Fuller
+    10738 | Spécialités du monde               | Andrew Fuller
+    10739 | Vins et alcools Chevalier          | Janet Leverling
+    10740 | White Clover Markets               | Margaret Peacock
+    10741 | Around the Horn                    | Margaret Peacock
+    10742 | Bottom-Dollar Markets              | Janet Leverling
+    10743 | Around the Horn                    | Nancy Davolio
+    10744 | Vaffeljernet                       | Michael Suyama
+    10745 | QUICK-Stop                         | Anne Dodsworth
+    10746 | Chop-suey Chinese                  | Nancy Davolio
+    10747 | Piccolo und mehr                   | Michael Suyama
+    10748 | Save-a-lot Markets                 | Janet Leverling
+    10749 | Island Trading                     | Margaret Peacock
+    10750 | Wartian Herkku                     | Anne Dodsworth
+    10751 | Richter Supermarkt                 | Janet Leverling
+    10752 | North/South                        | Andrew Fuller
+    10753 | Franchi S.p.A.                     | Janet Leverling
+    10754 | Magazzini Alimentari Riuniti       | Michael Suyama
+    10755 | Bon app'                           | Margaret Peacock
+    10756 | Split Rail Beer & Ale              | Laura Callahan
+    10757 | Save-a-lot Markets                 | Michael Suyama
+    10758 | Richter Supermarkt                 | Janet Leverling
+    10759 | Ana Trujillo Emparedados y helados | Janet Leverling
+    10760 | Maison Dewey                       | Margaret Peacock
+    10761 | Rattlesnake Canyon Grocery         | Steven Buchanan
+    10762 | Folk och fä HB                     | Janet Leverling
+    10763 | Folies gourmandes                  | Janet Leverling
+    10764 | Ernst Handel                       | Michael Suyama
+    10765 | QUICK-Stop                         | Janet Leverling
+    10766 | Ottilies Käseladen                 | Margaret Peacock
+    10767 | Suprêmes délices                   | Margaret Peacock
+    10768 | Around the Horn                    | Janet Leverling
+    10769 | Vaffeljernet                       | Janet Leverling
+    10770 | Hanari Carnes                      | Laura Callahan
+    10771 | Ernst Handel                       | Anne Dodsworth
+    10772 | Lehmanns Marktstand                | Janet Leverling
+    10773 | Ernst Handel                       | Nancy Davolio
+    10774 | Folk och fä HB                     | Margaret Peacock
+    10775 | The Cracker Box                    | Robert King
+    10776 | Ernst Handel                       | Nancy Davolio
+    10777 | Gourmet Lanchonetes                | Robert King
+    10778 | Berglunds snabbköp                 | Janet Leverling
+    10779 | Morgenstern Gesundkost             | Janet Leverling
+    10780 | LILA-Supermercado                  | Andrew Fuller
+    10781 | Wartian Herkku                     | Andrew Fuller
+    10782 | Cactus Comidas para llevar         | Anne Dodsworth
+    10783 | Hanari Carnes                      | Margaret Peacock
+    10784 | Magazzini Alimentari Riuniti       | Margaret Peacock
+    10785 | GROSELLA-Restaurante               | Nancy Davolio
+    10786 | Queen Cozinha                      | Laura Callahan
+    10787 | La maison d'Asie                   | Andrew Fuller
+    10788 | QUICK-Stop                         | Nancy Davolio
+    10789 | Folies gourmandes                  | Nancy Davolio
+    10790 | Gourmet Lanchonetes                | Michael Suyama
+    10791 | Frankenversand                     | Michael Suyama
+    10792 | Wolski  Zajazd                     | Nancy Davolio
+    10793 | Around the Horn                    | Janet Leverling
+    10794 | Que Delícia                        | Michael Suyama
+    10795 | Ernst Handel                       | Laura Callahan
+    10796 | HILARION-Abastos                   | Janet Leverling
+    10797 | Drachenblut Delikatessen           | Robert King
+    10798 | Island Trading                     | Andrew Fuller
+    10799 | Königlich Essen                    | Anne Dodsworth
+    10800 | Seven Seas Imports                 | Nancy Davolio
+    10801 | Bólido Comidas preparadas          | Margaret Peacock
+    10802 | Simons bistro                      | Margaret Peacock
+    10803 | Wellington Importadora             | Margaret Peacock
+    10804 | Seven Seas Imports                 | Michael Suyama
+    10805 | The Big Cheese                     | Andrew Fuller
+    10806 | Victuailles en stock               | Janet Leverling
+    10807 | Franchi S.p.A.                     | Margaret Peacock
+    10808 | Old World Delicatessen             | Andrew Fuller
+    10809 | Wellington Importadora             | Robert King
+    10810 | Laughing Bacchus Wine Cellars      | Andrew Fuller
+    10811 | LINO-Delicateses                   | Laura Callahan
+    10812 | Reggiani Caseifici                 | Steven Buchanan
+    10813 | Ricardo Adocicados                 | Nancy Davolio
+    10814 | Victuailles en stock               | Janet Leverling
+    10815 | Save-a-lot Markets                 | Andrew Fuller
+    10816 | Great Lakes Food Market            | Margaret Peacock
+    10817 | Königlich Essen                    | Janet Leverling
+    10818 | Magazzini Alimentari Riuniti       | Robert King
+    10819 | Cactus Comidas para llevar         | Andrew Fuller
+    10820 | Rattlesnake Canyon Grocery         | Janet Leverling
+    10821 | Split Rail Beer & Ale              | Nancy Davolio
+    10822 | Trail's Head Gourmet Provisioners  | Michael Suyama
+    10823 | LILA-Supermercado                  | Steven Buchanan
+    10824 | Folk och fä HB                     | Laura Callahan
+    10825 | Drachenblut Delikatessen           | Nancy Davolio
+    10826 | Blondesddsl père et fils           | Michael Suyama
+    10827 | Bon app'                           | Nancy Davolio
+    10828 | Rancho grande                      | Anne Dodsworth
+    10829 | Island Trading                     | Anne Dodsworth
+    10830 | Tradição Hipermercados             | Margaret Peacock
+    10831 | Santé Gourmet                      | Janet Leverling
+    10832 | La maison d'Asie                   | Andrew Fuller
+    10833 | Ottilies Käseladen                 | Michael Suyama
+    10834 | Tradição Hipermercados             | Nancy Davolio
+    10835 | Alfreds Futterkiste                | Nancy Davolio
+    10836 | Ernst Handel                       | Robert King
+    10837 | Berglunds snabbköp                 | Anne Dodsworth
+    10838 | LINO-Delicateses                   | Janet Leverling
+    10839 | Tradição Hipermercados             | Janet Leverling
+    10840 | LINO-Delicateses                   | Margaret Peacock
+    10841 | Suprêmes délices                   | Steven Buchanan
+    10842 | Tortuga Restaurante                | Nancy Davolio
+    10843 | Victuailles en stock               | Margaret Peacock
+    10844 | Piccolo und mehr                   | Laura Callahan
+    10845 | QUICK-Stop                         | Laura Callahan
+    10846 | Suprêmes délices                   | Andrew Fuller
+    10847 | Save-a-lot Markets                 | Margaret Peacock
+    10848 | Consolidated Holdings              | Robert King
+    10849 | Königlich Essen                    | Anne Dodsworth
+    10850 | Victuailles en stock               | Nancy Davolio
+    10851 | Ricardo Adocicados                 | Steven Buchanan
+    10852 | Rattlesnake Canyon Grocery         | Laura Callahan
+    10853 | Blauer See Delikatessen            | Anne Dodsworth
+    10854 | Ernst Handel                       | Janet Leverling
+    10855 | Old World Delicatessen             | Janet Leverling
+    10856 | Antonio Moreno Taquería            | Janet Leverling
+    10857 | Berglunds snabbköp                 | Laura Callahan
+    10858 | La corne d'abondance               | Andrew Fuller
+    10859 | Frankenversand                     | Nancy Davolio
+    10860 | France restauration                | Janet Leverling
+    10861 | White Clover Markets               | Margaret Peacock
+    10862 | Lehmanns Marktstand                | Laura Callahan
+    10863 | HILARION-Abastos                   | Margaret Peacock
+    10864 | Around the Horn                    | Margaret Peacock
+    10865 | QUICK-Stop                         | Andrew Fuller
+    10866 | Berglunds snabbköp                 | Steven Buchanan
+    10867 | Lonesome Pine Restaurant           | Michael Suyama
+    10868 | Queen Cozinha                      | Robert King
+    10869 | Seven Seas Imports                 | Steven Buchanan
+    10870 | Wolski  Zajazd                     | Steven Buchanan
+    10871 | Bon app'                           | Anne Dodsworth
+    10872 | Godos Cocina Típica                | Steven Buchanan
+    10873 | Wilman Kala                        | Margaret Peacock
+    10874 | Godos Cocina Típica                | Steven Buchanan
+    10875 | Berglunds snabbköp                 | Margaret Peacock
+    10876 | Bon app'                           | Robert King
+    10877 | Ricardo Adocicados                 | Nancy Davolio
+    10878 | QUICK-Stop                         | Margaret Peacock
+    10879 | Wilman Kala                        | Janet Leverling
+    10880 | Folk och fä HB                     | Robert King
+    10881 | Cactus Comidas para llevar         | Margaret Peacock
+    10882 | Save-a-lot Markets                 | Margaret Peacock
+    10883 | Lonesome Pine Restaurant           | Laura Callahan
+    10884 | Let's Stop N Shop                  | Margaret Peacock
+    10885 | Suprêmes délices                   | Michael Suyama
+    10886 | Hanari Carnes                      | Nancy Davolio
+    10887 | Galería del gastrónomo             | Laura Callahan
+    10888 | Godos Cocina Típica                | Nancy Davolio
+    10889 | Rattlesnake Canyon Grocery         | Anne Dodsworth
+    10890 | Du monde entier                    | Robert King
+    10891 | Lehmanns Marktstand                | Robert King
+    10892 | Maison Dewey                       | Margaret Peacock
+    10893 | Königlich Essen                    | Anne Dodsworth
+    10894 | Save-a-lot Markets                 | Nancy Davolio
+    10895 | Ernst Handel                       | Janet Leverling
+    10896 | Maison Dewey                       | Robert King
+    10897 | Hungry Owl All-Night Grocers       | Janet Leverling
+    10898 | Océano Atlántico Ltda.             | Margaret Peacock
+    10899 | LILA-Supermercado                  | Steven Buchanan
+    10900 | Wellington Importadora             | Nancy Davolio
+    10901 | HILARION-Abastos                   | Margaret Peacock
+    10902 | Folk och fä HB                     | Nancy Davolio
+    10903 | Hanari Carnes                      | Janet Leverling
+    10904 | White Clover Markets               | Janet Leverling
+    10905 | Wellington Importadora             | Anne Dodsworth
+    10906 | Wolski  Zajazd                     | Margaret Peacock
+    10907 | Spécialités du monde               | Michael Suyama
+    10908 | Reggiani Caseifici                 | Margaret Peacock
+    10909 | Santé Gourmet                      | Nancy Davolio
+    10910 | Wilman Kala                        | Nancy Davolio
+    10911 | Godos Cocina Típica                | Janet Leverling
+    10912 | Hungry Owl All-Night Grocers       | Andrew Fuller
+    10913 | Queen Cozinha                      | Margaret Peacock
+    10914 | Queen Cozinha                      | Michael Suyama
+    10915 | Tortuga Restaurante                | Andrew Fuller
+    10916 | Rancho grande                      | Nancy Davolio
+    10917 | Romero y tomillo                   | Margaret Peacock
+    10918 | Bottom-Dollar Markets              | Janet Leverling
+    10919 | LINO-Delicateses                   | Andrew Fuller
+    10920 | Around the Horn                    | Margaret Peacock
+    10921 | Vaffeljernet                       | Nancy Davolio
+    10922 | Hanari Carnes                      | Steven Buchanan
+    10923 | La maison d'Asie                   | Robert King
+    10924 | Berglunds snabbköp                 | Janet Leverling
+    10925 | Hanari Carnes                      | Janet Leverling
+    10926 | Ana Trujillo Emparedados y helados | Margaret Peacock
+    10927 | La corne d'abondance               | Margaret Peacock
+    10928 | Galería del gastrónomo             | Nancy Davolio
+    10929 | Frankenversand                     | Michael Suyama
+    10930 | Suprêmes délices                   | Margaret Peacock
+    10931 | Richter Supermarkt                 | Margaret Peacock
+    10932 | Bon app'                           | Laura Callahan
+    10933 | Island Trading                     | Michael Suyama
+    10934 | Lehmanns Marktstand                | Janet Leverling
+    10935 | Wellington Importadora             | Margaret Peacock
+    10936 | Great Lakes Food Market            | Janet Leverling
+    10937 | Cactus Comidas para llevar         | Robert King
+    10938 | QUICK-Stop                         | Janet Leverling
+    10939 | Magazzini Alimentari Riuniti       | Andrew Fuller
+    10940 | Bon app'                           | Laura Callahan
+    10941 | Save-a-lot Markets                 | Robert King
+    10942 | Reggiani Caseifici                 | Anne Dodsworth
+    10943 | B's Beverages                      | Margaret Peacock
+    10944 | Bottom-Dollar Markets              | Michael Suyama
+    10945 | Morgenstern Gesundkost             | Margaret Peacock
+    10946 | Vaffeljernet                       | Nancy Davolio
+    10947 | B's Beverages                      | Janet Leverling
+    10948 | Godos Cocina Típica                | Janet Leverling
+    10949 | Bottom-Dollar Markets              | Andrew Fuller
+    10950 | Magazzini Alimentari Riuniti       | Nancy Davolio
+    10951 | Richter Supermarkt                 | Anne Dodsworth
+    10952 | Alfreds Futterkiste                | Nancy Davolio
+    10953 | Around the Horn                    | Anne Dodsworth
+    10954 | LINO-Delicateses                   | Steven Buchanan
+    10955 | Folk och fä HB                     | Laura Callahan
+    10956 | Blauer See Delikatessen            | Michael Suyama
+    10957 | HILARION-Abastos                   | Laura Callahan
+    10958 | Océano Atlántico Ltda.             | Robert King
+    10959 | Gourmet Lanchonetes                | Michael Suyama
+    10960 | HILARION-Abastos                   | Janet Leverling
+    10961 | Queen Cozinha                      | Laura Callahan
+    10962 | QUICK-Stop                         | Laura Callahan
+    10963 | Furia Bacalhau e Frutos do Mar     | Anne Dodsworth
+    10964 | Spécialités du monde               | Janet Leverling
+    10965 | Old World Delicatessen             | Michael Suyama
+    10966 | Chop-suey Chinese                  | Margaret Peacock
+    10967 | Toms Spezialitäten                 | Andrew Fuller
+    10968 | Ernst Handel                       | Nancy Davolio
+    10969 | Comércio Mineiro                   | Nancy Davolio
+    10970 | Bólido Comidas preparadas          | Anne Dodsworth
+    10971 | France restauration                | Andrew Fuller
+    10972 | La corne d'abondance               | Margaret Peacock
+    10973 | La corne d'abondance               | Michael Suyama
+    10974 | Split Rail Beer & Ale              | Janet Leverling
+    10975 | Bottom-Dollar Markets              | Nancy Davolio
+    10976 | HILARION-Abastos                   | Nancy Davolio
+    10977 | Folk och fä HB                     | Laura Callahan
+    10978 | Maison Dewey                       | Anne Dodsworth
+    10979 | Ernst Handel                       | Laura Callahan
+    10980 | Folk och fä HB                     | Margaret Peacock
+    10981 | Hanari Carnes                      | Nancy Davolio
+    10982 | Bottom-Dollar Markets              | Andrew Fuller
+    10983 | Save-a-lot Markets                 | Andrew Fuller
+    10984 | Save-a-lot Markets                 | Nancy Davolio
+    10985 | Hungry Owl All-Night Grocers       | Andrew Fuller
+    10986 | Océano Atlántico Ltda.             | Laura Callahan
+    10987 | Eastern Connection                 | Laura Callahan
+    10988 | Rattlesnake Canyon Grocery         | Janet Leverling
+    10989 | Que Delícia                        | Andrew Fuller
+    10990 | Ernst Handel                       | Andrew Fuller
+    10991 | QUICK-Stop                         | Nancy Davolio
+    10992 | The Big Cheese                     | Nancy Davolio
+    10993 | Folk och fä HB                     | Robert King
+    10994 | Vaffeljernet                       | Andrew Fuller
+    10995 | Pericles Comidas clásicas          | Nancy Davolio
+    10996 | QUICK-Stop                         | Margaret Peacock
+    10997 | LILA-Supermercado                  | Laura Callahan
+    10998 | Wolski  Zajazd                     | Laura Callahan
+    10999 | Ottilies Käseladen                 | Michael Suyama
+    11000 | Rattlesnake Canyon Grocery         | Andrew Fuller
+    11001 | Folk och fä HB                     | Andrew Fuller
+    11002 | Save-a-lot Markets                 | Margaret Peacock
+    11003 | The Cracker Box                    | Janet Leverling
+    11004 | Maison Dewey                       | Janet Leverling
+    11005 | Wilman Kala                        | Andrew Fuller
+    11006 | Great Lakes Food Market            | Janet Leverling
+    11007 | Princesa Isabel Vinhos             | Laura Callahan
+    11008 | Ernst Handel                       | Robert King
+    11009 | Godos Cocina Típica                | Andrew Fuller
+    11010 | Reggiani Caseifici                 | Andrew Fuller
+    11011 | Alfreds Futterkiste                | Janet Leverling
+    11012 | Frankenversand                     | Nancy Davolio
+    11013 | Romero y tomillo                   | Andrew Fuller
+    11014 | LINO-Delicateses                   | Andrew Fuller
+    11015 | Santé Gourmet                      | Andrew Fuller
+    11016 | Around the Horn                    | Anne Dodsworth
+    11017 | Ernst Handel                       | Anne Dodsworth
+    11018 | Lonesome Pine Restaurant           | Margaret Peacock
+    11019 | Rancho grande                      | Michael Suyama
+    11020 | Ottilies Käseladen                 | Andrew Fuller
+    11021 | QUICK-Stop                         | Janet Leverling
+    11022 | Hanari Carnes                      | Anne Dodsworth
+    11023 | B's Beverages                      | Nancy Davolio
+    11024 | Eastern Connection                 | Margaret Peacock
+    11025 | Wartian Herkku                     | Michael Suyama
+    11026 | Franchi S.p.A.                     | Margaret Peacock
+    11027 | Bottom-Dollar Markets              | Nancy Davolio
+    11028 | Königlich Essen                    | Andrew Fuller
+    11029 | Chop-suey Chinese                  | Margaret Peacock
+    11030 | Save-a-lot Markets                 | Robert King
+    11031 | Save-a-lot Markets                 | Michael Suyama
+    11032 | White Clover Markets               | Andrew Fuller
+    11033 | Richter Supermarkt                 | Robert King
+    11034 | Old World Delicatessen             | Laura Callahan
+    11035 | Suprêmes délices                   | Andrew Fuller
+    11036 | Drachenblut Delikatessen           | Laura Callahan
+    11037 | Godos Cocina Típica                | Robert King
+    11038 | Suprêmes délices                   | Nancy Davolio
+    11039 | LINO-Delicateses                   | Nancy Davolio
+    11040 | Great Lakes Food Market            | Margaret Peacock
+    11041 | Chop-suey Chinese                  | Janet Leverling
+    11042 | Comércio Mineiro                   | Andrew Fuller
+    11043 | Spécialités du monde               | Steven Buchanan
+    11044 | Wolski  Zajazd                     | Margaret Peacock
+    11045 | Bottom-Dollar Markets              | Michael Suyama
+    11046 | Die Wandernde Kuh                  | Laura Callahan
+    11047 | Eastern Connection                 | Robert King
+    11048 | Bottom-Dollar Markets              | Robert King
+    11049 | Gourmet Lanchonetes                | Janet Leverling
+    11050 | Folk och fä HB                     | Laura Callahan
+    11051 | La maison d'Asie                   | Robert King
+    11052 | Hanari Carnes                      | Janet Leverling
+    11053 | Piccolo und mehr                   | Andrew Fuller
+    11054 | Cactus Comidas para llevar         | Laura Callahan
+    11055 | HILARION-Abastos                   | Robert King
+    11056 | Eastern Connection                 | Laura Callahan
+    11057 | North/South                        | Janet Leverling
+    11058 | Blauer See Delikatessen            | Anne Dodsworth
+    11059 | Ricardo Adocicados                 | Andrew Fuller
+    11060 | Franchi S.p.A.                     | Andrew Fuller
+    11061 | Great Lakes Food Market            | Margaret Peacock
+    11062 | Reggiani Caseifici                 | Margaret Peacock
+    11063 | Hungry Owl All-Night Grocers       | Janet Leverling
+    11064 | Save-a-lot Markets                 | Nancy Davolio
+    11065 | LILA-Supermercado                  | Laura Callahan
+    11066 | White Clover Markets               | Robert King
+    11067 | Drachenblut Delikatessen           | Nancy Davolio
+    11068 | Queen Cozinha                      | Laura Callahan
+    11069 | Tortuga Restaurante                | Nancy Davolio
+    11070 | Lehmanns Marktstand                | Andrew Fuller
+    11071 | LILA-Supermercado                  | Nancy Davolio
+    11072 | Ernst Handel                       | Margaret Peacock
+    11073 | Pericles Comidas clásicas          | Andrew Fuller
+    11074 | Simons bistro                      | Robert King
+    11075 | Richter Supermarkt                 | Laura Callahan
+    11076 | Bon app'                           | Margaret Peacock
+    11077 | Rattlesnake Canyon Grocery         | Nancy Davolio
+(830 rows)
+
+SELECT c.company_name AS cliente,
+       p.product_name,
+       od.quantity,
+       o.ship_country
+FROM orders o
+JOIN customers c      ON o.customer_id = c.customer_id
+JOIN order_details od ON o.order_id = od.order_id
+JOIN products p       ON od.product_id = p.product_id
+WHERE o.ship_country = 'Germany';
+         cliente          |           product_name           | quantity | ship_country 
+--------------------------+----------------------------------+----------+--------------
+ Toms Spezialitäten       | Tofu                             |        9 | Germany
+ Toms Spezialitäten       | Manjimup Dried Apples            |       40 | Germany
+ Ottilies Käseladen       | Jack's New England Clam Chowder  |       16 | Germany
+ Ottilies Käseladen       | Ravioli Angelo                   |       50 | Germany
+ Ottilies Käseladen       | Tarte au sucre                   |       15 | Germany
+ Ottilies Käseladen       | Outback Lager                    |       21 | Germany
+ Frankenversand           | Boston Crab Meat                 |       50 | Germany
+ Frankenversand           | Raclette Courdavault             |       70 | Germany
+ Frankenversand           | Lakkalikööri                     |       15 | Germany
+ QUICK-Stop               | Ikura                            |       24 | Germany
+ QUICK-Stop               | Gorgonzola Telino                |       15 | Germany
+ QUICK-Stop               | Geitost                          |       20 | Germany
+ QUICK-Stop               | Boston Crab Meat                 |       60 | Germany
+ QUICK-Stop               | Lakkalikööri                     |       33 | Germany
+ Morgenstern Gesundkost   | Rössle Sauerkraut                |       20 | Germany
+ Morgenstern Gesundkost   | Tarte au sucre                   |       12 | Germany
+ Lehmanns Marktstand      | Alice Mutton                     |       15 | Germany
+ Lehmanns Marktstand      | Schoggi Schokolade               |       15 | Germany
+ Lehmanns Marktstand      | Gula Malacca                     |       21 | Germany
+ Lehmanns Marktstand      | Camembert Pierrot                |       20 | Germany
+ Lehmanns Marktstand      | Laughing Lumberjack Lager        |        5 | Germany
+ QUICK-Stop               | Chai                             |       45 | Germany
+ QUICK-Stop               | Boston Crab Meat                 |       40 | Germany
+ QUICK-Stop               | Perth Pasties                    |       36 | Germany
+ QUICK-Stop               | Steeleye Stout                   |      100 | Germany
+ QUICK-Stop               | Tarte au sucre                   |       40 | Germany
+ Die Wandernde Kuh        | Boston Crab Meat                 |       10 | Germany
+ Die Wandernde Kuh        | Gnocchi di nonna Alice           |       20 | Germany
+ Die Wandernde Kuh        | Rössle Sauerkraut                |        4 | Germany
+ Die Wandernde Kuh        | Ipoh Coffee                      |       24 | Germany
+ Die Wandernde Kuh        | Perth Pasties                    |       20 | Germany
+ Die Wandernde Kuh        | Rhönbräu Klosterbier             |       10 | Germany
+ QUICK-Stop               | Inlagd Sill                      |       12 | Germany
+ Königlich Essen          | Genen Shouyu                     |        5 | Germany
+ Königlich Essen          | NuNuCa Nuß-Nougat-Creme          |        4 | Germany
+ Königlich Essen          | Chartreuse verte                 |        4 | Germany
+ Königlich Essen          | Grandma's Boysenberry Spread     |        6 | Germany
+ Königlich Essen          | Konbu                            |       12 | Germany
+ Königlich Essen          | Tofu                             |        9 | Germany
+ Königlich Essen          | Gorgonzola Telino                |        4 | Germany
+ Königlich Essen          | Mozzarella di Giovanni           |       40 | Germany
+ Frankenversand           | Tunnbröd                         |       40 | Germany
+ Frankenversand           | Gumbär Gummibärchen              |       24 | Germany
+ Frankenversand           | Inlagd Sill                      |       20 | Germany
+ Frankenversand           | Gravad lax                       |       28 | Germany
+ Frankenversand           | Mozzarella di Giovanni           |       25 | Germany
+ Frankenversand           | Chang                            |       24 | Germany
+ Frankenversand           | Gorgonzola Telino                |       56 | Germany
+ Frankenversand           | Inlagd Sill                      |       40 | Germany
+ Frankenversand           | Pâté chinois                     |       40 | Germany
+ Lehmanns Marktstand      | Wimmers gute Semmelknödel        |       50 | Germany
+ Lehmanns Marktstand      | Scottish Longbreads              |        4 | Germany
+ Lehmanns Marktstand      | Lakkalikööri                     |       15 | Germany
+ QUICK-Stop               | Northwoods Cranberry Sauce       |       70 | Germany
+ QUICK-Stop               | Teatime Chocolate Biscuits       |       80 | Germany
+ QUICK-Stop               | Singaporean Hokkien Fried Mee    |        9 | Germany
+ Die Wandernde Kuh        | Chai                             |       15 | Germany
+ Die Wandernde Kuh        | Tunnbröd                         |       25 | Germany
+ Die Wandernde Kuh        | Gorgonzola Telino                |       30 | Germany
+ Die Wandernde Kuh        | Pâté chinois                     |       12 | Germany
+ Die Wandernde Kuh        | Gudbrandsdalsost                 |       20 | Germany
+ QUICK-Stop               | Chartreuse verte                 |       54 | Germany
+ QUICK-Stop               | Camembert Pierrot                |       55 | Germany
+ Drachenblut Delikatessen | Gorgonzola Telino                |       20 | Germany
+ Drachenblut Delikatessen | Rhönbräu Klosterbier             |       12 | Germany
+ Drachenblut Delikatessen | Lakkalikööri                     |       12 | Germany
+ Drachenblut Delikatessen | Konbu                            |       18 | Germany
+ Frankenversand           | Tunnbröd                         |       40 | Germany
+ Frankenversand           | Flotemysost                      |       60 | Germany
+ Frankenversand           | Mozzarella di Giovanni           |       21 | Germany
+ Ottilies Käseladen       | Queso Cabrales                   |       30 | Germany
+ Ottilies Käseladen       | Gudbrandsdalsost                 |       15 | Germany
+ Ottilies Käseladen       | Flotemysost                      |       15 | Germany
+ QUICK-Stop               | Chang                            |       60 | Germany
+ QUICK-Stop               | Zaanse koeken                    |       55 | Germany
+ QUICK-Stop               | Sirop d'érable                   |       16 | Germany
+ QUICK-Stop               | Longlife Tofu                    |       15 | Germany
+ Toms Spezialitäten       | Teatime Chocolate Biscuits       |       15 | Germany
+ Toms Spezialitäten       | Sasquatch Ale                    |       20 | Germany
+ Toms Spezialitäten       | Ravioli Angelo                   |       15 | Germany
+ Toms Spezialitäten       | Teatime Chocolate Biscuits       |       12 | Germany
+ Toms Spezialitäten       | Guaraná Fantástica               |       20 | Germany
+ Toms Spezialitäten       | Gorgonzola Telino                |        3 | Germany
+ Toms Spezialitäten       | Filo Mix                         |       15 | Germany
+ QUICK-Stop               | Pâté chinois                     |      120 | Germany
+ QUICK-Stop               | Wimmers gute Semmelknödel        |       35 | Germany
+ QUICK-Stop               | Louisiana Fiery Hot Pepper Sauce |       28 | Germany
+ QUICK-Stop               | Original Frankfurter grüne Soße  |       55 | Germany
+ Königlich Essen          | Sir Rodney's Scones              |       40 | Germany
+ Königlich Essen          | Maxilaku                         |       21 | Germany
+ Königlich Essen          | Raclette Courdavault             |       36 | Germany
+ Königlich Essen          | Nord-Ost Matjeshering            |        8 | Germany
+ Königlich Essen          | Ipoh Coffee                      |       15 | Germany
+ Frankenversand           | Raclette Courdavault             |       30 | Germany
+ Frankenversand           | Röd Kaviar                       |       20 | Germany
+ Lehmanns Marktstand      | Gnocchi di nonna Alice           |       14 | Germany
+ Lehmanns Marktstand      | Mozzarella di Giovanni           |       25 | Germany
+ Lehmanns Marktstand      | Original Frankfurter grüne Soße  |       25 | Germany
+ Blauer See Delikatessen  | Tourtière                        |       20 | Germany
+ Königlich Essen          | NuNuCa Nuß-Nougat-Creme          |       18 | Germany
+ Königlich Essen          | Outback Lager                    |       14 | Germany
+ Ottilies Käseladen       | Konbu                            |       10 | Germany
+ Ottilies Käseladen       | Chartreuse verte                 |       10 | Germany
+ Blauer See Delikatessen  | Rössle Sauerkraut                |        3 | Germany
+ Die Wandernde Kuh        | Sir Rodney's Scones              |       40 | Germany
+ Die Wandernde Kuh        | Mascarpone Fabioli               |       50 | Germany
+ Die Wandernde Kuh        | Sirop d'érable                   |       15 | Germany
+ QUICK-Stop               | Mishi Kobe Niku                  |       16 | Germany
+ QUICK-Stop               | Pavlova                          |       50 | Germany
+ QUICK-Stop               | Schoggi Schokolade               |      120 | Germany
+ QUICK-Stop               | Geitost                          |       16 | Germany
+ QUICK-Stop               | Camembert Pierrot                |       84 | Germany
+ Lehmanns Marktstand      | Chai                             |       40 | Germany
+ Lehmanns Marktstand      | Northwoods Cranberry Sauce       |       24 | Germany
+ Lehmanns Marktstand      | Nord-Ost Matjeshering            |       20 | Germany
+ Lehmanns Marktstand      | Boston Crab Meat                 |       25 | Germany
+ QUICK-Stop               | Chef Anton's Cajun Seasoning     |       50 | Germany
+ QUICK-Stop               | Inlagd Sill                      |       30 | Germany
+ Lehmanns Marktstand      | Nord-Ost Matjeshering            |       10 | Germany
+ Lehmanns Marktstand      | Boston Crab Meat                 |       10 | Germany
+ Lehmanns Marktstand      | Tourtière                        |       10 | Germany
+ Lehmanns Marktstand      | Queso Manchego La Pastora        |       15 | Germany
+ Lehmanns Marktstand      | Gorgonzola Telino                |       20 | Germany
+ Lehmanns Marktstand      | Geitost                          |       30 | Germany
+ Lehmanns Marktstand      | Camembert Pierrot                |       35 | Germany
+ QUICK-Stop               | Aniseed Syrup                    |       60 | Germany
+ QUICK-Stop               | Gumbär Gummibärchen              |       40 | Germany
+ QUICK-Stop               | Côte de Blaye                    |       30 | Germany
+ QUICK-Stop               | Scottish Longbreads              |       35 | Germany
+ Königlich Essen          | Queso Cabrales                   |       15 | Germany
+ Königlich Essen          | Tourtière                        |       24 | Germany
+ Toms Spezialitäten       | Sasquatch Ale                    |       10 | Germany
+ Toms Spezialitäten       | Jack's New England Clam Chowder  |       14 | Germany
+ QUICK-Stop               | Gorgonzola Telino                |       55 | Germany
+ QUICK-Stop               | Rogede sild                      |      100 | Germany
+ QUICK-Stop               | Manjimup Dried Apples            |       48 | Germany
+ Ottilies Käseladen       | Pavlova                          |       30 | Germany
+ Ottilies Käseladen       | Tunnbröd                         |       20 | Germany
+ Ottilies Käseladen       | Tarte au sucre                   |       20 | Germany
+ Ottilies Käseladen       | Original Frankfurter grüne Soße  |       10 | Germany
+ Lehmanns Marktstand      | Wimmers gute Semmelknödel        |       30 | Germany
+ Lehmanns Marktstand      | Rhönbräu Klosterbier             |       20 | Germany
+ Frankenversand           | Nord-Ost Matjeshering            |       20 | Germany
+ Frankenversand           | Tarte au sucre                   |       15 | Germany
+ Morgenstern Gesundkost   | Raclette Courdavault             |       12 | Germany
+ Morgenstern Gesundkost   | Vegie-spread                     |        6 | Germany
+ Morgenstern Gesundkost   | Mozzarella di Giovanni           |       30 | Germany
+ Morgenstern Gesundkost   | Lakkalikööri                     |       10 | Germany
+ Ottilies Käseladen       | Tofu                             |       15 | Germany
+ Ottilies Käseladen       | Jack's New England Clam Chowder  |        9 | Germany
+ Ottilies Käseladen       | Louisiana Fiery Hot Pepper Sauce |       30 | Germany
+ Blauer See Delikatessen  | Ravioli Angelo                   |        4 | Germany
+ Blauer See Delikatessen  | Lakkalikööri                     |       14 | Germany
+ QUICK-Stop               | Carnarvon Tigers                 |       40 | Germany
+ QUICK-Stop               | Singaporean Hokkien Fried Mee    |      100 | Germany
+ Lehmanns Marktstand      | Genen Shouyu                     |       25 | Germany
+ Lehmanns Marktstand      | Gumbär Gummibärchen              |        5 | Germany
+ Lehmanns Marktstand      | Sir Rodney's Marmalade           |       21 | Germany
+ Lehmanns Marktstand      | Gudbrandsdalsost                 |       20 | Germany
+ Lehmanns Marktstand      | Lakkalikööri                     |        4 | Germany
+ Toms Spezialitäten       | Gnocchi di nonna Alice           |       28 | Germany
+ Blauer See Delikatessen  | Queso Cabrales                   |       14 | Germany
+ Blauer See Delikatessen  | Sir Rodney's Scones              |        8 | Germany
+ Blauer See Delikatessen  | Chartreuse verte                 |        5 | Germany
+ Frankenversand           | Tofu                             |       21 | Germany
+ Frankenversand           | Teatime Chocolate Biscuits       |       15 | Germany
+ Frankenversand           | Sir Rodney's Scones              |       25 | Germany
+ Frankenversand           | Guaraná Fantástica               |        3 | Germany
+ Frankenversand           | Steeleye Stout                   |       30 | Germany
+ Königlich Essen          | Pâté chinois                     |       12 | Germany
+ Königlich Essen          | Lakkalikööri                     |       35 | Germany
+ Die Wandernde Kuh        | Chang                            |       30 | Germany
+ Die Wandernde Kuh        | Geitost                          |       20 | Germany
+ Die Wandernde Kuh        | Gudbrandsdalsost                 |       20 | Germany
+ Die Wandernde Kuh        | Outback Lager                    |       15 | Germany
+ Alfreds Futterkiste      | Rössle Sauerkraut                |       15 | Germany
+ Alfreds Futterkiste      | Chartreuse verte                 |       21 | Germany
+ Alfreds Futterkiste      | Spegesild                        |        2 | Germany
+ Die Wandernde Kuh        | Teatime Chocolate Biscuits       |       12 | Germany
+ Die Wandernde Kuh        | Gustaf's Knäckebröd              |       20 | Germany
+ Frankenversand           | Pavlova                          |       30 | Germany
+ Frankenversand           | Camembert Pierrot                |       20 | Germany
+ QUICK-Stop               | Sir Rodney's Scones              |       60 | Germany
+ QUICK-Stop               | Boston Crab Meat                 |       70 | Germany
+ QUICK-Stop               | Camembert Pierrot                |       55 | Germany
+ QUICK-Stop               | Original Frankfurter grüne Soße  |       70 | Germany
+ Die Wandernde Kuh        | Gorgonzola Telino                |        8 | Germany
+ Die Wandernde Kuh        | Pâté chinois                     |        4 | Germany
+ Die Wandernde Kuh        | Wimmers gute Semmelknödel        |       15 | Germany
+ Frankenversand           | Tunnbröd                         |       32 | Germany
+ Frankenversand           | Spegesild                        |       60 | Germany
+ Frankenversand           | Laughing Lumberjack Lager        |       25 | Germany
+ Frankenversand           | Röd Kaviar                       |       50 | Germany
+ Frankenversand           | Rhönbräu Klosterbier             |       25 | Germany
+ Frankenversand           | Tofu                             |       30 | Germany
+ Frankenversand           | Perth Pasties                    |       10 | Germany
+ Frankenversand           | Escargots de Bourgogne           |       30 | Germany
+ Ottilies Käseladen       | Boston Crab Meat                 |       20 | Germany
+ Ottilies Käseladen       | Zaanse koeken                    |       40 | Germany
+ Ottilies Käseladen       | Camembert Pierrot                |       30 | Germany
+ QUICK-Stop               | Chai                             |       30 | Germany
+ QUICK-Stop               | Thüringer Rostbratwurst          |       40 | Germany
+ QUICK-Stop               | Ipoh Coffee                      |       40 | Germany
+ QUICK-Stop               | Gula Malacca                     |       24 | Germany
+ QUICK-Stop               | Tarte au sucre                   |       48 | Germany
+ Alfreds Futterkiste      | Vegie-spread                     |       20 | Germany
+ QUICK-Stop               | Uncle Bob's Organic Dried Pears  |       90 | Germany
+ QUICK-Stop               | Raclette Courdavault             |       25 | Germany
+ QUICK-Stop               | Outback Lager                    |       50 | Germany
+ Morgenstern Gesundkost   | Zaanse koeken                    |       12 | Germany
+ Alfreds Futterkiste      | Aniseed Syrup                    |        6 | Germany
+ Alfreds Futterkiste      | Lakkalikööri                     |       15 | Germany
+ Frankenversand           | Sir Rodney's Scones              |       32 | Germany
+ Frankenversand           | Tourtière                        |       15 | Germany
+ Frankenversand           | Gudbrandsdalsost                 |       25 | Germany
+ Königlich Essen          | Queso Manchego La Pastora        |       36 | Germany
+ Königlich Essen          | Pavlova                          |       20 | Germany
+ Königlich Essen          | Inlagd Sill                      |       40 | Germany
+ Königlich Essen          | Tarte au sucre                   |       20 | Germany
+ QUICK-Stop               | Gula Malacca                     |       50 | Germany
+ QUICK-Stop               | Carnarvon Tigers                 |       24 | Germany
+ QUICK-Stop               | Gula Malacca                     |       16 | Germany
+ QUICK-Stop               | Raclette Courdavault             |       45 | Germany
+ QUICK-Stop               | Mozzarella di Giovanni           |        7 | Germany
+ QUICK-Stop               | Louisiana Fiery Hot Pepper Sauce |       80 | Germany
+ Ottilies Käseladen       | Chang                            |       40 | Germany
+ Ottilies Käseladen       | Uncle Bob's Organic Dried Pears  |       35 | Germany
+ Ottilies Käseladen       | Scottish Longbreads              |       40 | Germany
+ Lehmanns Marktstand      | Thüringer Rostbratwurst          |       18 | Germany
+ Lehmanns Marktstand      | Raclette Courdavault             |       25 | Germany
+ Morgenstern Gesundkost   | Pavlova                          |       20 | Germany
+ Morgenstern Gesundkost   | Tarte au sucre                   |       20 | Germany
+ QUICK-Stop               | Teatime Chocolate Biscuits       |       50 | Germany
+ QUICK-Stop               | Rhönbräu Klosterbier             |       40 | Germany
+ Frankenversand           | Thüringer Rostbratwurst          |       14 | Germany
+ Frankenversand           | Jack's New England Clam Chowder  |       20 | Germany
+ Drachenblut Delikatessen | Queso Cabrales                   |       20 | Germany
+ Königlich Essen          | Konbu                            |       20 | Germany
+ Königlich Essen          | Guaraná Fantástica               |       20 | Germany
+ Königlich Essen          | Raclette Courdavault             |       25 | Germany
+ Königlich Essen          | Gumbär Gummibärchen              |       40 | Germany
+ Königlich Essen          | Côte de Blaye                    |       30 | Germany
+ Königlich Essen          | Boston Crab Meat                 |       60 | Germany
+ Königlich Essen          | Tarte au sucre                   |       25 | Germany
+ Drachenblut Delikatessen | Gumbär Gummibärchen              |       12 | Germany
+ Drachenblut Delikatessen | Perth Pasties                    |       20 | Germany
+ Ottilies Käseladen       | Uncle Bob's Organic Dried Pears  |       20 | Germany
+ Ottilies Käseladen       | Gorgonzola Telino                |        9 | Germany
+ Ottilies Käseladen       | Perth Pasties                    |        9 | Germany
+ Alfreds Futterkiste      | Raclette Courdavault             |       15 | Germany
+ Alfreds Futterkiste      | Original Frankfurter grüne Soße  |        2 | Germany
+ QUICK-Stop               | Tunnbröd                         |       70 | Germany
+ QUICK-Stop               | Steeleye Stout                   |       25 | Germany
+ QUICK-Stop               | Singaporean Hokkien Fried Mee    |       42 | Germany
+ QUICK-Stop               | Escargots de Bourgogne           |       60 | Germany
+ QUICK-Stop               | Wimmers gute Semmelknödel        |       48 | Germany
+ Königlich Essen          | Aniseed Syrup                    |       49 | Germany
+ Königlich Essen          | Gumbär Gummibärchen              |       18 | Germany
+ Blauer See Delikatessen  | Carnarvon Tigers                 |       10 | Germany
+ Frankenversand           | Guaraná Fantástica               |       40 | Germany
+ Frankenversand           | Tourtière                        |       35 | Germany
+ Frankenversand           | Wimmers gute Semmelknödel        |       30 | Germany
+ Lehmanns Marktstand      | Queso Cabrales                   |       25 | Germany
+ Lehmanns Marktstand      | Filo Mix                         |        8 | Germany
+ QUICK-Stop               | Côte de Blaye                    |       60 | Germany
+ QUICK-Stop               | Chartreuse verte                 |       80 | Germany
+ QUICK-Stop               | Sir Rodney's Marmalade           |       20 | Germany
+ Lehmanns Marktstand      | Nord-Ost Matjeshering            |       15 | Germany
+ Königlich Essen          | Northwoods Cranberry Sauce       |       30 | Germany
+ Königlich Essen          | Guaraná Fantástica               |       10 | Germany
+ Königlich Essen          | Thüringer Rostbratwurst          |       24 | Germany
+ Königlich Essen          | Nord-Ost Matjeshering            |       35 | Germany
+ Königlich Essen          | Inlagd Sill                      |       20 | Germany
+ Frankenversand           | Sir Rodney's Scones              |       60 | Germany
+ Frankenversand           | Rhönbräu Klosterbier             |       49 | Germany
+ Frankenversand           | Original Frankfurter grüne Soße  |       15 | Germany
+ Lehmanns Marktstand      | Grandma's Boysenberry Spread     |       20 | Germany
+ QUICK-Stop               | Konbu                            |       20 | Germany
+ QUICK-Stop               | Ipoh Coffee                      |       24 | Germany
+ QUICK-Stop               | Camembert Pierrot                |       49 | Germany
+ QUICK-Stop               | Flotemysost                      |       35 | Germany
+ Morgenstern Gesundkost   | Konbu                            |       20 | Germany
+ Morgenstern Gesundkost   | Gorgonzola Telino                |       10 | Germany
+ Alfreds Futterkiste      | Grandma's Boysenberry Spread     |       16 | Germany
+ Alfreds Futterkiste      | Rössle Sauerkraut                |        2 | Germany
+ Blauer See Delikatessen  | Sir Rodney's Scones              |       12 | Germany
+ Blauer See Delikatessen  | Zaanse koeken                    |       14 | Germany
+ Blauer See Delikatessen  | Manjimup Dried Apples            |        8 | Germany
+ QUICK-Stop               | Uncle Bob's Organic Dried Pears  |       45 | Germany
+ QUICK-Stop               | Konbu                            |       77 | Germany
+ QUICK-Stop               | Perth Pasties                    |       20 | Germany
+ QUICK-Stop               | Gudbrandsdalsost                 |        9 | Germany
+ QUICK-Stop               | Lakkalikööri                     |       44 | Germany
+ Toms Spezialitäten       | Teatime Chocolate Biscuits       |       12 | Germany
+ Toms Spezialitäten       | Maxilaku                         |       40 | Germany
+ QUICK-Stop               | Chang                            |       50 | Germany
+ QUICK-Stop               | Outback Lager                    |       20 | Germany
+ QUICK-Stop               | Lakkalikööri                     |       90 | Germany
+ QUICK-Stop               | Singaporean Hokkien Fried Mee    |       40 | Germany
+ Ottilies Käseladen       | Jack's New England Clam Chowder  |       20 | Germany
+ Ottilies Käseladen       | Manjimup Dried Apples            |       15 | Germany
+ Ottilies Käseladen       | Original Frankfurter grüne Soße  |       21 | Germany
+ Alfreds Futterkiste      | Escargots de Bourgogne           |       40 | Germany
+ Alfreds Futterkiste      | Flotemysost                      |       20 | Germany
+ Frankenversand           | Teatime Chocolate Biscuits       |       50 | Germany
+ Frankenversand           | Camembert Pierrot                |       36 | Germany
+ Frankenversand           | Flotemysost                      |       60 | Germany
+ Ottilies Käseladen       | Ikura                            |       24 | Germany
+ QUICK-Stop               | Chang                            |       11 | Germany
+ QUICK-Stop               | Sir Rodney's Marmalade           |       15 | Germany
+ QUICK-Stop               | Gumbär Gummibärchen              |       63 | Germany
+ QUICK-Stop               | Manjimup Dried Apples            |       44 | Germany
+ QUICK-Stop               | Mozzarella di Giovanni           |       35 | Germany
+ Königlich Essen          | Pâté chinois                     |       35 | Germany
+ Königlich Essen          | Raclette Courdavault             |       24 | Germany
+ Drachenblut Delikatessen | Konbu                            |        7 | Germany
+ Drachenblut Delikatessen | Raclette Courdavault             |       30 | Germany
+ Die Wandernde Kuh        | Queso Manchego La Pastora        |       20 | Germany
+ Die Wandernde Kuh        | Mascarpone Fabioli               |       15 | Germany
+ Die Wandernde Kuh        | Steeleye Stout                   |       18 | Germany
+ Blauer See Delikatessen  | Sir Rodney's Scones              |        3 | Germany
+ Blauer See Delikatessen  | Camembert Pierrot                |       21 | Germany
+ Blauer See Delikatessen  | Sirop d'érable                   |        4 | Germany
+ Drachenblut Delikatessen | Jack's New England Clam Chowder  |        9 | Germany
+ Lehmanns Marktstand      | Chai                             |       40 | Germany
+ Lehmanns Marktstand      | Chang                            |       20 | Germany
+ Lehmanns Marktstand      | Pavlova                          |       30 | Germany
+ Lehmanns Marktstand      | Gorgonzola Telino                |       20 | Germany
+(328 rows)
+
+SELECT e.first_name || ' ' || e.last_name AS empleado,
+       j.first_name || ' ' || j.last_name AS jefe
+FROM employees e
+LEFT JOIN employees j ON e.reports_to = j.employee_id
+ORDER BY jefe, empleado;
+     empleado     |      jefe       
+------------------+-----------------
+ Janet Leverling  | Andrew Fuller
+ Laura Callahan   | Andrew Fuller
+ Margaret Peacock | Andrew Fuller
+ Nancy Davolio    | Andrew Fuller
+ Steven Buchanan  | Andrew Fuller
+ Anne Dodsworth   | Steven Buchanan
+ Michael Suyama   | Steven Buchanan
+ Robert King      | Steven Buchanan
+ Andrew Fuller    | 
+(9 rows)
+
+SELECT c.category_name,
+       ROUND(SUM(od.quantity * od.unit_price * (1 - od.discount))::numeric, 2) AS total_ventas
+FROM order_details od
+JOIN products p   ON od.product_id = p.product_id
+JOIN categories c ON p.category_id = c.category_id
+GROUP BY c.category_name
+ORDER BY total_ventas DESC;
+ category_name  | total_ventas 
+----------------+--------------
+ Beverages      |    267868.18
+ Dairy Products |    234507.28
+ Confections    |    167357.23
+ Meat/Poultry   |    163022.36
+ Seafood        |    131261.74
+ Condiments     |    106047.08
+ Produce        |     99984.58
+ Grains/Cereals |     95744.59
+(8 rows)
+
+DROP SCHEMA IF EXISTS northwind_olap CASCADE;
+DROP SCHEMA
+CREATE SCHEMA IF NOT EXISTS northwind_olap;
+CREATE SCHEMA
+CREATE TABLE northwind_olap.fact_sales AS
+SELECT
+    od.order_id,
+    o.order_date,
+    o.customer_id,
+    o.employee_id,
+    o.ship_via AS shipper_id,
+    od.product_id,
+    od.quantity,
+    od.unit_price,
+    od.discount,
+    (od.quantity * od.unit_price * (1 - od.discount))::numeric(10,2) AS total_amount
+FROM public.order_details od
+JOIN public.orders o ON od.order_id = o.order_id;
+SELECT 2155
+SELECT * FROM northwind_olap.fact_sales LIMIT 10;
+ order_id | order_date | customer_id | employee_id | shipper_id | product_id | quantity | unit_price | discount | total_amount 
+----------+------------+-------------+-------------+------------+------------+----------+------------+----------+--------------
+    10248 | 1996-07-04 | VINET       |           5 |          3 |         11 |       12 |         14 |        0 |       168.00
+    10248 | 1996-07-04 | VINET       |           5 |          3 |         42 |       10 |        9.8 |        0 |        98.00
+    10248 | 1996-07-04 | VINET       |           5 |          3 |         72 |        5 |       34.8 |        0 |       174.00
+    10249 | 1996-07-05 | TOMSP       |           6 |          1 |         14 |        9 |       18.6 |        0 |       167.40
+    10249 | 1996-07-05 | TOMSP       |           6 |          1 |         51 |       40 |       42.4 |        0 |      1696.00
+    10250 | 1996-07-08 | HANAR       |           4 |          2 |         41 |       10 |        7.7 |        0 |        77.00
+    10250 | 1996-07-08 | HANAR       |           4 |          2 |         51 |       35 |       42.4 |     0.15 |      1261.40
+    10250 | 1996-07-08 | HANAR       |           4 |          2 |         65 |       15 |       16.8 |     0.15 |       214.20
+    10251 | 1996-07-08 | VICTE       |           3 |          1 |         22 |        6 |       16.8 |     0.05 |        95.76
+    10251 | 1996-07-08 | VICTE       |           3 |          1 |         57 |       15 |       15.6 |     0.05 |       222.30
+(10 rows)
+
+SELECT
+    (SELECT COUNT(*) FROM public.order_details)     AS lineas_origen,
+    (SELECT COUNT(*) FROM northwind_olap.fact_sales) AS lineas_fact;
+ lineas_origen | lineas_fact 
+---------------+-------------
+          2155 |        2155
+(1 row)
+
+CREATE TABLE northwind_olap.dim_customer AS
+SELECT
+    customer_id,
+    company_name,
+    contact_name,
+    country,
+    city,
+    region
+FROM public.customers;
+SELECT 91
+CREATE TABLE northwind_olap.dim_product AS
+SELECT
+    p.product_id,
+    p.product_name,
+    c.category_name,
+    s.company_name AS supplier_name
+FROM public.products p
+LEFT JOIN public.categories c ON p.category_id = c.category_id
+LEFT JOIN public.suppliers s  ON p.supplier_id = s.supplier_id;
+SELECT 77
+CREATE TABLE northwind_olap.dim_employee AS
+SELECT
+    employee_id,
+    first_name,
+    last_name,
+    title,
+    city,
+    country
+FROM public.employees;
+SELECT 9
+CREATE TABLE northwind_olap.dim_shipper AS
+SELECT
+    shipper_id,
+    company_name AS shipper_name
+FROM public.shippers;
+SELECT 6
+CREATE TABLE northwind_olap.dim_date AS
+SELECT DISTINCT
+    order_date::date AS date_key,
+    EXTRACT(YEAR FROM order_date)::int    AS year,
+    EXTRACT(QUARTER FROM order_date)::int AS quarter,
+    EXTRACT(MONTH FROM order_date)::int   AS month,
+    TO_CHAR(order_date, 'FMMonth')        AS month_name,
+    EXTRACT(DAY FROM order_date)::int     AS day,
+    EXTRACT(DOW FROM order_date)::int     AS weekday,      -- 0 = domingo ... 6 = sabado
+    TO_CHAR(order_date, 'FMDay')          AS weekday_name
+FROM public.orders
+WHERE order_date IS NOT NULL;
+SELECT 480
+               List of relations
+     Schema     |     Name     | Type  | Owner  
+----------------+--------------+-------+--------
+ northwind_olap | dim_customer | table | myuser
+ northwind_olap | dim_date     | table | myuser
+ northwind_olap | dim_employee | table | myuser
+ northwind_olap | dim_product  | table | myuser
+ northwind_olap | dim_shipper  | table | myuser
+ northwind_olap | fact_sales   | table | myuser
+(6 rows)
+
+SELECT
+    p.category_name,
+    SUM(f.total_amount) AS total_sales
+FROM northwind_olap.fact_sales f
+JOIN northwind_olap.dim_product p ON f.product_id = p.product_id
+GROUP BY p.category_name
+ORDER BY total_sales DESC;
+ category_name  | total_sales 
+----------------+-------------
+ Beverages      |   267868.16
+ Dairy Products |   234507.26
+ Confections    |   167357.19
+ Meat/Poultry   |   163022.37
+ Seafood        |   131261.72
+ Condiments     |   106047.09
+ Produce        |    99984.57
+ Grains/Cereals |    95744.59
+(8 rows)
+
+SELECT
+    p.product_name,
+    SUM(f.total_amount) AS total_sales
+FROM northwind_olap.fact_sales f
+JOIN northwind_olap.dim_product p ON f.product_id = p.product_id
+GROUP BY p.product_name
+ORDER BY total_sales DESC;
+           product_name           | total_sales 
+----------------------------------+-------------
+ Côte de Blaye                    |   141396.73
+ Thüringer Rostbratwurst          |    80368.69
+ Raclette Courdavault             |    71155.70
+ Tarte au sucre                   |    47234.95
+ Camembert Pierrot                |    46825.48
+ Gnocchi di nonna Alice           |    42593.06
+ Manjimup Dried Apples            |    41819.65
+ Alice Mutton                     |    32698.38
+ Carnarvon Tigers                 |    29171.88
+ Rössle Sauerkraut                |    25696.64
+ Mozzarella di Giovanni           |    24900.13
+ Ipoh Coffee                      |    23526.70
+ Sir Rodney's Marmalade           |    22563.36
+ Uncle Bob's Organic Dried Pears  |    22044.30
+ Wimmers gute Semmelknödel        |    21957.97
+ Gudbrandsdalsost                 |    21942.36
+ Ikura                            |    20867.34
+ Perth Pasties                    |    20574.17
+ Gumbär Gummibärchen              |    19849.13
+ Flotemysost                      |    19551.02
+ Boston Crab Meat                 |    17910.63
+ Pâté chinois                     |    17426.40
+ Pavlova                          |    17215.78
+ Vegie-spread                     |    16701.09
+ Chang                            |    16355.96
+ Lakkalikööri                     |    15760.44
+ Schoggi Schokolade               |    15099.87
+ Gorgonzola Telino                |    14920.86
+ Sirop d'érable                   |    14352.60
+ Louisiana Fiery Hot Pepper Sauce |    13869.89
+ Steeleye Stout                   |    13644.00
+ Inlagd Sill                      |    13458.46
+ Nord-Ost Matjeshering            |    13424.19
+ Queso Cabrales                   |    12901.77
+ Chai                             |    12788.10
+ Northwoods Cranberry Sauce       |    12772.00
+ Chartreuse verte                 |    12294.54
+ Queso Manchego La Pastora        |    12257.66
+ Outback Lager                    |    10672.65
+ Gula Malacca                     |     9915.95
+ Maxilaku                         |     9244.60
+ Original Frankfurter grüne Soße  |     9171.63
+ Sir Rodney's Scones              |     9104.00
+ Scottish Longbreads              |     8714.00
+ Jack's New England Clam Chowder  |     8680.33
+ Singaporean Hokkien Fried Mee    |     8575.00
+ Chef Anton's Cajun Seasoning     |     8567.90
+ Mascarpone Fabioli               |     8404.16
+ Rhönbräu Klosterbier             |     8177.48
+ Tofu                             |     7991.48
+ Ravioli Angelo                   |     7661.55
+ Mishi Kobe Niku                  |     7226.50
+ Grandma's Boysenberry Spread     |     7137.00
+ Gustaf's Knäckebröd              |     7122.36
+ Sasquatch Ale                    |     6350.40
+ Spegesild                        |     5883.00
+ Escargots de Bourgogne           |     5881.68
+ Teatime Chocolate Biscuits       |     5862.62
+ Chef Anton's Gumbo Mix           |     5347.21
+ Konbu                            |     4960.44
+ Tourtière                        |     4728.23
+ Tunnbröd                         |     4601.70
+ Guaraná Fantástica               |     4504.36
+ Rogede sild                      |     4338.17
+ Röd Kaviar                       |     3997.20
+ Zaanse koeken                    |     3958.08
+ NuNuCa Nuß-Nougat-Creme          |     3704.40
+ Valkoinen suklaa                 |     3437.69
+ Louisiana Hot Spiced Okra        |     3383.00
+ Filo Mix                         |     3232.95
+ Aniseed Syrup                    |     3044.00
+ Gravad lax                       |     2688.40
+ Longlife Tofu                    |     2432.50
+ Laughing Lumberjack Lager        |     2396.80
+ Genen Shouyu                     |     1784.82
+ Geitost                          |     1648.12
+ Chocolade                        |     1368.71
+(77 rows)
+
+SELECT
+    c.country,
+    SUM(f.total_amount) AS total_sales
+FROM northwind_olap.fact_sales f
+JOIN northwind_olap.dim_customer c ON f.customer_id = c.customer_id
+GROUP BY c.country
+ORDER BY total_sales DESC;
+   country   | total_sales 
+-------------+-------------
+ USA         |   245584.59
+ Germany     |   230284.62
+ Austria     |   128003.83
+ Brazil      |   106925.77
+ France      |    81358.31
+ UK          |    58971.31
+ Venezuela   |    56810.63
+ Sweden      |    54495.14
+ Canada      |    50196.29
+ Ireland     |    49979.90
+ Belgium     |    33824.86
+ Denmark     |    32661.02
+ Switzerland |    31692.64
+ Mexico      |    23582.07
+ Finland     |    18810.05
+ Spain       |    17983.20
+ Italy       |    15770.16
+ Portugal    |    11472.36
+ Argentina   |     8119.10
+ Norway      |     5735.15
+ Poland      |     3531.95
+(21 rows)
+
+SELECT
+    e.first_name || ' ' || e.last_name AS employee_name,
+    SUM(f.total_amount) AS total_sales,
+    COUNT(DISTINCT f.order_id) AS orders_handled
+FROM northwind_olap.fact_sales f
+JOIN northwind_olap.dim_employee e ON f.employee_id = e.employee_id
+GROUP BY employee_name
+ORDER BY total_sales DESC;
+  employee_name   | total_sales | orders_handled 
+------------------+-------------+----------------
+ Margaret Peacock |   232890.83 |            156
+ Janet Leverling  |   202812.83 |            127
+ Nancy Davolio    |   192107.57 |            123
+ Andrew Fuller    |   166537.76 |             96
+ Laura Callahan   |   126862.28 |            104
+ Robert King      |   124568.24 |             72
+ Anne Dodsworth   |    77308.05 |             43
+ Michael Suyama   |    73913.13 |             67
+ Steven Buchanan  |    68792.26 |             42
+(9 rows)
+
+SELECT
+    d.year,
+    d.month,
+    d.month_name,
+    SUM(f.total_amount) AS total_sales
+FROM northwind_olap.fact_sales f
+JOIN northwind_olap.dim_date d ON f.order_date = d.date_key
+GROUP BY d.year, d.month, d.month_name
+ORDER BY d.year, d.month;
+ year | month | month_name | total_sales 
+------+-------+------------+-------------
+ 1996 |     7 | July       |    27861.89
+ 1996 |     8 | August     |    25485.27
+ 1996 |     9 | September  |    26381.40
+ 1996 |    10 | October    |    37515.72
+ 1996 |    11 | November   |    45600.04
+ 1996 |    12 | December   |    45239.63
+ 1997 |     1 | January    |    61258.06
+ 1997 |     2 | February   |    38483.63
+ 1997 |     3 | March      |    38547.21
+ 1997 |     4 | April      |    53032.95
+ 1997 |     5 | May        |    53781.29
+ 1997 |     6 | June       |    36362.79
+ 1997 |     7 | July       |    51020.84
+ 1997 |     8 | August     |    47287.67
+ 1997 |     9 | September  |    55629.23
+ 1997 |    10 | October    |    66749.24
+ 1997 |    11 | November   |    43533.79
+ 1997 |    12 | December   |    71398.41
+ 1998 |     1 | January    |    94222.12
+ 1998 |     2 | February   |    99415.29
+ 1998 |     3 | March      |   104854.15
+ 1998 |     4 | April      |   123798.69
+ 1998 |     5 | May        |    18333.64
+(23 rows)
+
+SELECT
+    c.company_name AS customer,
+    SUM(f.total_amount) AS total_sales
+FROM northwind_olap.fact_sales f
+JOIN northwind_olap.dim_customer c ON f.customer_id = c.customer_id
+GROUP BY c.company_name
+ORDER BY total_sales DESC
+LIMIT 10;
+           customer           | total_sales 
+------------------------------+-------------
+ QUICK-Stop                   |   110277.31
+ Ernst Handel                 |   104874.97
+ Save-a-lot Markets           |   104361.94
+ Rattlesnake Canyon Grocery   |    51097.80
+ Hungry Owl All-Night Grocers |    49979.90
+ Hanari Carnes                |    32841.37
+ Königlich Essen              |    30908.38
+ Folk och fä HB               |    29567.56
+ Mère Paillarde               |    28872.19
+ White Clover Markets         |    27363.60
+(10 rows)
+
+SELECT
+    s.shipper_name,
+    SUM(f.total_amount) AS total_sales,
+    COUNT(DISTINCT f.order_id) AS total_orders
+FROM northwind_olap.fact_sales f
+JOIN northwind_olap.dim_shipper s ON f.shipper_id = s.shipper_id
+GROUP BY s.shipper_name
+ORDER BY total_sales DESC;
+   shipper_name   | total_sales | total_orders 
+------------------+-------------+--------------
+ United Package   |   533547.60 |          326
+ Federal Shipping |   383405.46 |          255
+ Speedy Express   |   348839.89 |          249
+(3 rows)
+
