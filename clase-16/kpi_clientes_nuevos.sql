@@ -1,5 +1,4 @@
--- KPI: clientes nuevos por mes
--- Un cliente cuenta como nuevo en el mes de su primera compra.
+-- clientes nuevos por mes
 WITH primera_compra AS (
     SELECT customer_id, MIN(order_date) AS fecha
     FROM northwind_olap.fact_sales
